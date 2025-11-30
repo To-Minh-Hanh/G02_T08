@@ -1,0 +1,3031 @@
+[
+  {
+    "product_name": "iPhone 15 Pro Max",
+    "product_id": "AF2042",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "Sarah Jenkins",
+        "content": "Absolutely love the titanium finish! It feels so much lighter than my 14 Pro Max. The camera zoom is a game changer for concerts.",
+        "review_id": "RV000001"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "David Chen",
+        "content": "It gets noticeably hot when playing Genshin Impact for more than 30 minutes. Expected better thermal management for the price.",
+        "review_id": "RV000004"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "TechGuy99",
+        "content": "A beast of a machine. The A17 Pro chip handles video editing like a breeze. Screen is stunning outdoors.",
+        "review_id": "RV000007"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "Chris P.",
+        "content": "Delivered fast. The natural titanium color is elegant. FaceID is lightning fast. No complaints so far.",
+        "review_id": "RV000009"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "AngryBuyer",
+        "content": "Arrived with a scratch on the screen. Returned immediately. Quality control seems to be slipping.",
+        "review_id": "RV000010"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "Rebecca S.",
+        "content": "Battery lasts me all day with heavy use. The dynamic island is actually useful for tracking my Uber rides.",
+        "review_id": "RV000014"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "Kevin Hart",
+        "content": "Integration with my Apple Watch and AirPods is seamless. This is peak smartphone experience.",
+        "review_id": "RV000016"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "Brian L.",
+        "content": "Gaming on this feels like a console. Resident Evil Village runs smoothly. Incredible engineering.",
+        "review_id": "RV000018"
+      }
+    ]
+  },
+  {
+    "product_name": "Samsung Galaxy S24 Ultra",
+    "product_id": "LW2139",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "John Doe",
+        "content": "The flat screen is finally back! S-Pen is as useful as ever. The AI features for translation are mind-blowing.",
+        "review_id": "RV000021"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "Peter Parker",
+        "content": "The anti-reflective screen coating is underrated. I can use this in bright sunlight without any glare.",
+        "review_id": "RV000024"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "Mark Zuckerberg",
+        "content": "Note taking with the S-Pen is smooth. The battery life is a beast, easily lasts 1.5 days.",
+        "review_id": "RV000027"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "Robert D.",
+        "content": "200MP camera is overkill but fun. The AI photo editing to move objects around is magic.",
+        "review_id": "RV000029"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "Steve Rogers",
+        "content": "Expensive. The AI features are cool but some require an internet connection which is annoying when traveling.",
+        "review_id": "RV000032"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "Tony S.",
+        "content": "Video stabilization is top tier. Filmed a whole vlog walking around and it looked like I used a gimbal.",
+        "review_id": "RV000035"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "Hater101",
+        "content": "Screen developed a graininess issue in low light. Support was unhelpful. Returning it.",
+        "review_id": "RV000036"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "Thor O.",
+        "content": "Indestructible feel. The Gorilla Armor glass seems very scratch resistant so far.",
+        "review_id": "RV000039"
+      }
+    ]
+  },
+  {
+    "product_name": "Xiaomi 14 Ultra",
+    "product_id": "WN2236",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "Lei Jun Fan",
+        "content": "This isn't a phone, it's a Leica camera that makes calls. The 1-inch sensor produces creamy bokeh naturally.",
+        "review_id": "RV000041"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "BatteryWatcher",
+        "content": "Camera is amazing, but the battery drains fast when you are shooting 4K video continuously.",
+        "review_id": "RV000044"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "CreativeSoul",
+        "content": "The Leica color profiles (Vibrant vs Authentic) give photos such a mood. I rarely need to edit them.",
+        "review_id": "RV000045"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "Chen Wei",
+        "content": "Incredible low light performance. The variable aperture allows for real depth of field control.",
+        "review_id": "RV000048"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "Art Vandelay",
+        "content": "The macro mode is stunning. I can see details on flowers I never noticed before.",
+        "review_id": "RV000050"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "Laura Croft",
+        "content": "It's very heavy with the huge camera bump. You get used to it, but it's top-heavy.",
+        "review_id": "RV000053"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "TechDreamer",
+        "content": "Best smartphone of the year for creatives. The separation of subject and background is perfect.",
+        "review_id": "RV000054"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "Diana P.",
+        "content": "Good value compared to the Pro Max if you care about photography above all else.",
+        "review_id": "RV000057"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "Bruce B.",
+        "content": "Resale value drops faster than iPhones. Keep that in mind if you upgrade every year.",
+        "review_id": "RV000059"
+      }
+    ]
+  },
+  {
+    "product_name": "Google Pixel 8 Pro",
+    "product_id": "HE2333",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "AndroidPurist",
+        "content": "The cleanest Android experience you can get. The Magic Editor is not a gimmick; it actually saved my vacation photos.",
+        "review_id": "RV000061"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "MobileGamer",
+        "content": "Good phone but the Tensor G3 chip still gets warm when playing heavy games like Genshin Impact.",
+        "review_id": "RV000064"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "PixelLover",
+        "content": "Call Screen is the best feature ever. I haven't spoken to a spammer in weeks. Worth the money just for that.",
+        "review_id": "RV000067"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "David K.",
+        "content": "Video Boost takes a while to process in the cloud, but the results in low light are incredible.",
+        "review_id": "RV000069"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "SpeedDemon",
+        "content": "Charging is slower than the competition. Takes over an hour to full charge. Google needs to up their game here.",
+        "review_id": "RV000072"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "Jessica J.",
+        "content": "Switched from iPhone. Transfer was easy. I love the 'At a Glance' widget on the home screen.",
+        "review_id": "RV000075"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "Mark R.",
+        "content": "Great screen visibility outdoors. The flat display makes applying screen protectors much easier.",
+        "review_id": "RV000078"
+      }
+    ]
+  },
+  {
+    "product_name": "MacBook Pro 14\" M3",
+    "product_id": "SV2430",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "AppleFanboy",
+        "content": "The battery life is witchcraft. I worked for 14 hours straight and still had 20% left. M3 is efficient.",
+        "review_id": "RV000081"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "TechCritic",
+        "content": "Selling a 'Pro' laptop with 8GB of RAM in 2024 is criminal. Do not buy the base model, get at least 16GB.",
+        "review_id": "RV000084"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "RoadWarrior",
+        "content": "Perfect size for travel. Fits on an airplane tray table easily. HDMI port is very handy for presentations.",
+        "review_id": "RV000087"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "Reviewer123",
+        "content": "The notch is still there, but you get used to it. It gives more screen real estate so I don't mind.",
+        "review_id": "RV000090"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "UnluckyBuyer",
+        "content": "Screen cracked spontaneously after 2 weeks. Apple Care handled it but I'm worried about durability.",
+        "review_id": "RV000092"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "Sarah L.",
+        "content": "MagSafe charging is the best. My dog tripped over the cord and the laptop stayed safe on the table.",
+        "review_id": "RV000095"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "RemoteWorker",
+        "content": "Webcam is 1080p and looks great for Zoom calls. Microphone quality is studio-grade.",
+        "review_id": "RV000098"
+      }
+    ]
+  },
+  {
+    "product_name": "Dell XPS 13 Plus",
+    "product_id": "DM2527",
+    "reviews": [
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "FunctionFirst",
+        "content": "I hate the capacitive touch function row. I need physical keys for Esc and F-keys. Form over function.",
+        "review_id": "RV000102"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "HotHands",
+        "content": "This thing gets HOT. The thermal management is poor for such a thin chassis. Uncomfortable on the lap.",
+        "review_id": "RV000104"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "TechTrend",
+        "content": "Build quality rivals the MacBook. The CNC aluminum feels robust. A true premium Windows ultrabook.",
+        "review_id": "RV000107"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "CorporateUser",
+        "content": "Fast performance for office tasks. The webcam is okay but could be better for the price point.",
+        "review_id": "RV000109"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "Futurist",
+        "content": "This is what laptops should look like in 2025. Bold design choices that pay off if you like minimalism.",
+        "review_id": "RV000112"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "WriterBlock",
+        "content": "The edge-to-edge keyboard is spacious. I can type for hours without fatigue.",
+        "review_id": "RV000115"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "Executive",
+        "content": "Looks very professional in meetings. Face login is instant. Highly recommended for executives.",
+        "review_id": "RV000118"
+      }
+    ]
+  },
+  {
+    "product_name": "Lenovo Legion 7",
+    "product_id": "OD2624",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "HardcoreGamer",
+        "content": "Absolute beast. Runs Cyberpunk 2077 on Ultra with Ray Tracing at 60+ FPS. The RGB lighting is beautiful.",
+        "review_id": "RV000121"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "BackPain",
+        "content": "This thing is a brick. The power brick alone weighs like 2 lbs. Strictly a desktop replacement.",
+        "review_id": "RV000124"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "RGBKing",
+        "content": "The per-key RGB and the light bar at the bottom are stunning. Software is easy to use to customize effects.",
+        "review_id": "RV000127"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "NoiseHater",
+        "content": "Fans sound like a jet engine taking off when in Performance mode. Headphones are mandatory.",
+        "review_id": "RV000129"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "StreamingGuy",
+        "content": "Ports are located on the back! This is the best design feature. Keeps my desk setup so clean.",
+        "review_id": "RV000132"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "LaptopFan",
+        "content": "Webcam has a physical kill switch which I appreciate for privacy. Quality is acceptable.",
+        "review_id": "RV000135"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "Overclocker",
+        "content": "Lenovo Vantage software makes overclocking safe and easy. Got extra performance with one click.",
+        "review_id": "RV000138"
+      }
+    ]
+  },
+  {
+    "product_name": "Asus ROG Strix G16",
+    "product_id": "ZU2721",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "CyberPunk",
+        "content": "The cyberpunk aesthetic is cool. The translucent sides and RGB light bar look amazing in the dark.",
+        "review_id": "RV000141"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "CoilWhine",
+        "content": "Great performance but my unit has noticeable coil whine when the GPU is under load. Annoying.",
+        "review_id": "RV000144"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "ScreenIssues",
+        "content": "Backlight bleed on the corners is very noticeable on black screens. Quality control lottery.",
+        "review_id": "RV000147"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "TechEnthusiast",
+        "content": "Upgradability is great. Easy to pop open and add another SSD or more RAM. Kudos to Asus.",
+        "review_id": "RV000150"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "Connectivity",
+        "content": "Good port selection. Thunderbolt 4 is included. Wish the power plug was on the back though.",
+        "review_id": "RV000153"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "SadBuyer",
+        "content": "Dead pixel in the center of the screen out of the box. Returning it for a replacement.",
+        "review_id": "RV000156"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "NightOwl",
+        "content": "The underglow lighting adds a nice ambiance to my room at night. Very immersive.",
+        "review_id": "RV000159"
+      }
+    ]
+  },
+  {
+    "product_name": "MSI Raider GE78",
+    "product_id": "KL2818",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "LightShow",
+        "content": "The Matrix Light Bar on the front is hypnotic. Best RGB implementation on any laptop, hands down.",
+        "review_id": "RV000161"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "SteelSeriesFan",
+        "content": "The SteelSeries keyboard is fantastic. Great tactile feedback and per-key lighting customization.",
+        "review_id": "RV000164"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "ScreenWatcher",
+        "content": "The 240Hz QHD screen is sharp and fast. Perfect balance between resolution and frame rate.",
+        "review_id": "RV000167"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "ConnectivityKing",
+        "content": "Thunderbolt 4, SD Express card reader, HDMI 2.1... it has every port you could possibly need.",
+        "review_id": "RV000170"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "UnluckyGamer",
+        "content": "Hinge made a cracking sound after 1 month and the bezel popped off. Poor build quality.",
+        "review_id": "RV000172"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "VRReady",
+        "content": "Crushes VR games. I use it with my Quest 3 and Half-Life Alyx runs flawlessly.",
+        "review_id": "RV000175"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "WorkPlay",
+        "content": "I use it for 3D modelling during the day and gaming at night. It handles both perfectly.",
+        "review_id": "RV000178"
+      }
+    ]
+  },
+  {
+    "product_name": "iPad Pro M4",
+    "product_id": "VC2915",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "AppleObsessed",
+        "content": "Unbelievably thin! I'm afraid I might snap it, but it feels sturdy. The Tandem OLED screen is the best display I've ever seen.",
+        "review_id": "RV000181"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "TechCritic",
+        "content": "Incredible hardware held back by iPadOS. It's still not a laptop replacement despite the M4 power.",
+        "review_id": "RV000184"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "BudgetBuyer",
+        "content": "Way too expensive. By the time you buy the pencil and keyboard, you could have bought two laptops.",
+        "review_id": "RV000187"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "Photographer",
+        "content": "The nano-texture glass option is great for drawing outdoors, but it slightly reduces contrast.",
+        "review_id": "RV000189"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "GraphicDesigner",
+        "content": "The barrel roll feature on the Pencil Pro allows for amazing brush control. Truly innovative.",
+        "review_id": "RV000192"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "AngryReturn",
+        "content": "Arrived bent in the box. Replacement process was a hassle. Check your unit carefully.",
+        "review_id": "RV000195"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "LuxuryFan",
+        "content": "Space Black looks incredible. It matches my MacBook Pro perfectly.",
+        "review_id": "RV000198"
+      }
+    ]
+  },
+  {
+    "product_name": "Samsung Galaxy Tab S9 Ultra",
+    "product_id": "GT3012",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "BigScreenFan",
+        "content": "This tablet is massive! It's basically a portable TV. The AMOLED screen is stunning for watching movies in bed.",
+        "review_id": "RV000201"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "Traveler101",
+        "content": "Too big for travel. It's awkward to hold on a plane. You definitely need a keyboard cover or a stand.",
+        "review_id": "RV000204"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "AndroidUser",
+        "content": "Apps are still not optimized for this screen size. Instagram looks terrible with huge black bars.",
+        "review_id": "RV000207"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "Sarah L.",
+        "content": "Battery life is good considering the huge screen. Lasts me about 2 days of moderate use.",
+        "review_id": "RV000209"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "MovieLover",
+        "content": "The speakers are loud and have decent bass. I don't even use headphones when watching Netflix.",
+        "review_id": "RV000212"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "UnluckyOne",
+        "content": "Screen arrived with a dead pixel cluster. Samsung support was slow to issue a replacement.",
+        "review_id": "RV000215"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "EcosystemFan",
+        "content": "Copy and paste between my S24 Ultra and this tablet is seamless. The ecosystem is maturing nicely.",
+        "review_id": "RV000218"
+      }
+    ]
+  },
+  {
+    "product_name": "Apple Watch Series 10",
+    "product_id": "RK3109",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "AppleFan",
+        "content": "The wide-angle OLED is gorgeous. I can read the time from any angle now. The thinner design is very noticeable.",
+        "review_id": "RV000221"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "BatteryWatcher",
+        "content": "Battery life is still the same 18 hours. Why can't they make it last 2 days like the Ultra?",
+        "review_id": "RV000224"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "UpgradeSkeptic",
+        "content": "Barely different from my Series 7. Not worth the upgrade if you have a recent model.",
+        "review_id": "RV000227"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "FitnessPro",
+        "content": "The larger screen makes interacting with apps so much easier. Typing on the keyboard is actually usable.",
+        "review_id": "RV000229"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "ReviewerX",
+        "content": "Smart Stack widgets are very useful. watchOS 11 runs buttery smooth on the S10 chip.",
+        "review_id": "RV000232"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "ScratchMagnet",
+        "content": "The Jet Black finish scratches if you look at it wrong. Get a case immediately.",
+        "review_id": "RV000234"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "Techie",
+        "content": "Double tap gesture is improved. I use it all the time to dismiss notifications when my hands are full.",
+        "review_id": "RV000236"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "OfficeWorker",
+        "content": "Voice isolation for calls is amazing. Took a call on a windy street and they heard me clearly.",
+        "review_id": "RV000239"
+      }
+    ]
+  },
+  {
+    "product_name": "Xiaomi Smart Band 8",
+    "product_id": "CB3206",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "ValueKing",
+        "content": "Unbeatable for the price. 60Hz screen makes scrolling feel so much smoother than the Band 7.",
+        "review_id": "RV000241"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "AppHater",
+        "content": "Hardware is great, software is messy. Mi Fitness app has some syncing issues with Google Fit.",
+        "review_id": "RV000244"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "SleepTracker",
+        "content": "Sleep tracking is very accurate. It detects my naps correctly too.",
+        "review_id": "RV000247"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "GPSUser",
+        "content": "Still no built-in GPS. You have to carry your phone with you for runs. Deal breaker for me.",
+        "review_id": "RV000250"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "Customizer",
+        "content": "Hundreds of watch faces to choose from. I change mine every day to match my outfit.",
+        "review_id": "RV000253"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "BoxerFan",
+        "content": "The boxing mode is fun to test punch speed, though I'm not sure how accurate it is scientifically.",
+        "review_id": "RV000255"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "DesignLover",
+        "content": "The metal finish makes it look much more premium than the plastic bands of the past.",
+        "review_id": "RV000258"
+      }
+    ]
+  },
+  {
+    "product_name": "Sony WH-1000XM5",
+    "product_id": "NS3303",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "Audiophile",
+        "content": "The ANC is witchcraft. I put these on in a noisy cafe and the world disappears. Sound signature is warm and pleasing.",
+        "review_id": "RV000261"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "BigHead",
+        "content": "The headband is too thin. It creates a pressure point on the top of my head after 2 hours.",
+        "review_id": "RV000264"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "CommuterKing",
+        "content": "Speak-to-chat feature is handy when ordering coffee. It pauses music automatically when I talk.",
+        "review_id": "RV000267"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "Connectivity",
+        "content": "Multipoint connection works well between my phone and laptop. Switching is seamless.",
+        "review_id": "RV000270"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "SilenceSeeker",
+        "content": "Best noise cancellation on the market. Blocks out crying babies on planes effectively.",
+        "review_id": "RV000273"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "BrokenHinge",
+        "content": "The swivel arm broke after 6 months of careful use. Warranty support was unhelpful.",
+        "review_id": "RV000275"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "ClassicalFan",
+        "content": "Soundstage is wider than previous models. Orchestral tracks sound airy and separated.",
+        "review_id": "RV000278"
+      }
+    ]
+  },
+  {
+    "product_name": "Bose QuietComfort Ultra",
+    "product_id": "YJ3400",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "ComfortKing",
+        "content": "As the name suggests, these are the most comfortable headphones I've ever worn. Clouds on your ears.",
+        "review_id": "RV000281"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "ConnectionIssues",
+        "content": "Had some bluetooth dropouts when walking in the city. Frustrating for a premium product.",
+        "review_id": "RV000284"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "PriceHater",
+        "content": "Way too expensive. The 'Ultra' branding doesn't justify the price hike over the regular QC.",
+        "review_id": "RV000287"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "BatteryLife",
+        "content": "Battery is good, about 24 hours. But keeping Immersive Audio on drains it much faster.",
+        "review_id": "RV000289"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "Silence",
+        "content": "Aware mode (transparency) is very natural. Doesn't sound robotic like older models.",
+        "review_id": "RV000292"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "StaticNoise",
+        "content": "My left earcup developed a static crackling noise after 2 weeks. Replacement pending.",
+        "review_id": "RV000294"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "PhysicalButtons",
+        "content": "Mix of touch volume strip and physical buttons. I prefer all buttons, but it works okay.",
+        "review_id": "RV000296"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "LongFlight",
+        "content": "Wore these for a 14-hour flight. No ear fatigue at all. Best travel companion.",
+        "review_id": "RV000299"
+      }
+    ]
+  },
+  {
+    "product_name": "AirPods Pro 2",
+    "product_id": "JA3497",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "AppleUser101",
+        "content": "The noise cancellation is twice as good as the first generation. It completely blocks out the subway noise.",
+        "review_id": "RV000301"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "CaseHater",
+        "content": "The glossy case scratches instantly. You need a cover. Also, the USB-C version should have been the default earlier.",
+        "review_id": "RV000304"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "AndroidGuy",
+        "content": "Functionality is limited on Android. No spatial audio, no auto-switching. Only buy if you have an iPhone.",
+        "review_id": "RV000307"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "ReviewerZ",
+        "content": "Volume control on the stem is a great addition. No need to reach for my phone anymore.",
+        "review_id": "RV000310"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "CallsOnly",
+        "content": "Microphone quality is good for calls, wind noise reduction is improved compared to Gen 1.",
+        "review_id": "RV000313"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "AudiophileLite",
+        "content": "Spatial Audio with head tracking is cool for movies, feels like a cinema experience.",
+        "review_id": "RV000316"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "FocusMode",
+        "content": "I use these to focus at work. The background sounds feature (rain, white noise) is built-in and great.",
+        "review_id": "RV000319"
+      }
+    ]
+  },
+  {
+    "product_name": "Marshall Emberton II",
+    "product_id": "UR3594",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "PortableFan",
+        "content": "Amazing battery life! I took it on a weekend camping trip and didn't need to charge it once. 30+ hours is real.",
+        "review_id": "RV000322"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "BassHead",
+        "content": "Bass is lacking compared to JBL Charge 5. It's clear, but doesn't have that deep thump for hip-hop.",
+        "review_id": "RV000324"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "Guitarist",
+        "content": "Soundstage is surprisingly wide for a small brick. 360-degree sound works well in the center of a room.",
+        "review_id": "RV000327"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "Audiophile",
+        "content": "No Aux input. Bluetooth only. A step back from the previous generation connectivity-wise.",
+        "review_id": "RV000330"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "DefectiveUnit",
+        "content": "Battery died and wouldn't hold a charge after 2 months. Waiting for warranty replacement.",
+        "review_id": "RV000333"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "TechUser",
+        "content": "Bluetooth 5.1 connection is stable. Range is good, I can walk to the next room without cutting out.",
+        "review_id": "RV000335"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "ReviewerX",
+        "content": "The red battery indicator bar is old school and very useful. You always know how much juice is left.",
+        "review_id": "RV000338"
+      }
+    ]
+  },
+  {
+    "product_name": "GoPro Hero 12",
+    "product_id": "FI3691",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "ActionHero",
+        "content": "HyperSmooth 6.0 is unbelievable. I went mountain biking and the footage looks like I was floating on air.",
+        "review_id": "RV000341"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "BatterySaver",
+        "content": "The Enduro battery included in the box is great. Lasts much longer in cold weather than previous models.",
+        "review_id": "RV000344"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "HeatWatcher",
+        "content": "Still overheats when shooting 4K 120fps for more than 15 minutes. Needs better thermal management.",
+        "review_id": "RV000347"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "TechGuy",
+        "content": "Max Lens Mod 2.0 is worth the extra money. The field of view is insanely wide.",
+        "review_id": "RV000349"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "MountMaster",
+        "content": "The 1/4-20 tripod thread built-in is a small change but huge for mounting. No more adapters needed!",
+        "review_id": "RV000352"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "StableCam",
+        "content": "Horizon Lock is magic. I can rotate the camera 360 degrees and the horizon stays perfectly level.",
+        "review_id": "RV000355"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "AdventureGal",
+        "content": "Rugged as always. Dropped it down a rocky hill and it just got a few scratches. Works fine.",
+        "review_id": "RV000358"
+      }
+    ]
+  },
+  {
+    "product_name": "DJI Mini 4 Pro",
+    "product_id": "QZ3788",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "DronePilot",
+        "content": "Omnidirectional obstacle avoidance on a Mini drone! This is a game changer. I fly with so much more confidence.",
+        "review_id": "RV000361"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "SignalWatcher",
+        "content": "O4 transmission is stable, but range in urban areas is still less than advertised due to interference.",
+        "review_id": "RV000364"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "NightOwl",
+        "content": "Night Shots video mode reduces noise significantly. City lights look crisp and clean.",
+        "review_id": "RV000367"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "Photographer",
+        "content": "48MP photos are sharp. Great for large prints. The RAW files have plenty of data to work with.",
+        "review_id": "RV000370"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "Reviewer123",
+        "content": "Cruise Control feature helps get smooth, steady shots without holding the stick constantly.",
+        "review_id": "RV000373"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "CrashTest",
+        "content": "Sensors failed to detect a thin wire and it crashed. Gimbal broke instantly. Repairs are expensive.",
+        "review_id": "RV000375"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "SilentFlyer",
+        "content": "Very quiet drone. It doesn't draw too much attention when flying in public parks.",
+        "review_id": "RV000378"
+      }
+    ]
+  },
+  {
+    "product_name": "Canon EOS R6 Mark II",
+    "product_id": "BQ3885",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "ProPhotog",
+        "content": "The autofocus is witchcraft. It locks onto eyes, animals, vehicles instantly. Hit rate is nearly 100%.",
+        "review_id": "RV000381"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "PixelPeeper",
+        "content": "24MP is enough for most, but I wish it had 30MP+ for cropping. Not a huge jump from the 20MP of the Mark I.",
+        "review_id": "RV000384"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "Ergonomics",
+        "content": "Canon grip is the best in the business. Fits my hand perfectly. The dedicated photo/video switch is very handy.",
+        "review_id": "RV000387"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "TechReview",
+        "content": "Pre-recording feature ensures I never miss the shot. Buffer works great.",
+        "review_id": "RV000390"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "Upgrade",
+        "content": "Upgraded from a DSLR (5D Mk IV). The difference in weight and focus speed is night and day. Never going back.",
+        "review_id": "RV000393"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "DefectiveSlot",
+        "content": "SD card slot 2 failed within a week. Had to send it in for repair. Quality control issue?",
+        "review_id": "RV000395"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "FocusKing",
+        "content": "The AI subject detection adds trains and planes now. As a spotter, this makes my life so easy.",
+        "review_id": "RV000398"
+      }
+    ]
+  },
+  {
+    "product_name": "Sony A7 IV",
+    "product_id": "MH3982",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "HybridShooter",
+        "content": "The perfect hybrid camera. 33MP is the sweet spot for photos, and video quality is superb. The autofocus is sticky like glue.",
+        "review_id": "RV000401"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "HeatCritic",
+        "content": "Overheats when recording 4K for long periods in the sun. You need to set the temp limit to 'High'.",
+        "review_id": "RV000404"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "BudgetUser",
+        "content": "Pricey. And they didn't include a battery charger in the box? For $2500, that is cheap behavior.",
+        "review_id": "RV000407"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "PhotoGeek",
+        "content": "Dynamic range is excellent. I can recover shadows from underexposed shots easily.",
+        "review_id": "RV000409"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "TechReviewer",
+        "content": "The new menu system is actually navigable! Huge improvement over the old confusing Sony menus.",
+        "review_id": "RV000412"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "DefectiveUnit",
+        "content": "Shutter failed after 5000 clicks. Repair center is taking forever. Very disappointed.",
+        "review_id": "RV000414"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "ProUser",
+        "content": "Customizable buttons everywhere. I can set it up exactly how I need for my workflow.",
+        "review_id": "RV000417"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "VideoEditor",
+        "content": "Gyro stabilization metadata allows for amazing stabilization in Catalyst Browse software.",
+        "review_id": "RV000420"
+      }
+    ]
+  },
+  {
+    "product_name": "Logitech MX Master 3S",
+    "product_id": "XY4079",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "ProductivityKing",
+        "content": "The Quiet Click buttons are amazing! I can work late at night without annoying my spouse. 8000 DPI sensor works on glass.",
+        "review_id": "RV000421"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "SmallHands",
+        "content": "Great mouse but it's too big and heavy for small hands. My wrist hurts after a few hours.",
+        "review_id": "RV000424"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "Gamer",
+        "content": "Polling rate is only 125Hz. Terrible for gaming. Laggy on high refresh rate screens. Strictly for office work.",
+        "review_id": "RV000427"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "BluetoothUser",
+        "content": "Connects up to 3 devices. Switching is instant. Occasional stutter on Bluetooth but the Bolt receiver is solid.",
+        "review_id": "RV000429"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "TechLead",
+        "content": "Best productivity mouse on the market. The customization in Logi Options+ is deep.",
+        "review_id": "RV000432"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "ScrollGlitch",
+        "content": "Scroll wheel started rattling and erratic scrolling after 6 months. Quality control issues.",
+        "review_id": "RV000434"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "CleanDesk",
+        "content": "No wires! Keeps my desk clean. The Bolt receiver is more secure than the old Unifying receiver.",
+        "review_id": "RV000436"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "RemoteWorker",
+        "content": "The silence is the best part. I can click during Zoom calls and nobody hears it.",
+        "review_id": "RV000439"
+      }
+    ]
+  },
+  {
+    "product_name": "Razer DeathAdder V3 Pro",
+    "product_id": "IP4176",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "FpsPro",
+        "content": "63 grams! It feels like holding air. My aim in Valorant has improved significantly. Best ergo shape ever.",
+        "review_id": "RV000441"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "RGBLover",
+        "content": "No RGB lighting? I know it saves weight, but I miss the flashy lights for my setup.",
+        "review_id": "RV000444"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "GripTape",
+        "content": "The coating is very slippery if your hands are dry. You have to apply the included grip tape, which looks ugly.",
+        "review_id": "RV000447"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "ProAim",
+        "content": "Motion Sync makes tracking feel incredibly raw and responsive. Side buttons are well placed.",
+        "review_id": "RV000449"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "EsportsReady",
+        "content": "No creaking or flexing on the shell despite being so light. Build quality is top notch.",
+        "review_id": "RV000452"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "ScrollWheel",
+        "content": "Scroll wheel encoder failed after 2 months. Keeps scrolling up when I scroll down. RMA process is slow.",
+        "review_id": "RV000454"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "LeftHanded",
+        "content": "Ergonomics are for right hands only. Wish they made a left-handed version of this superlight.",
+        "review_id": "RV000456"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "HappyGamer",
+        "content": "The best competitive gaming mouse right now. Shape, weight, sensor - it has it all.",
+        "review_id": "RV000459"
+      }
+    ]
+  },
+  {
+    "product_name": "SteelSeries Apex Pro TKL",
+    "product_id": "TG4273",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "RapidTrigger",
+        "content": "Rapid Trigger update changed everything! Counter-strafing in CS2 feels like cheating. Must have for FPS.",
+        "review_id": "RV000461"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "SoundCritic",
+        "content": "The stabilizers rattle a bit. For the price, I expected a better sound profile. It sounds 'pingy'.",
+        "review_id": "RV000464"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "SoftwareHater",
+        "content": "SteelSeries GG software is bloated. It runs so many background processes. Hardware is good, software is bad.",
+        "review_id": "RV000467"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "Typist",
+        "content": "I set the actuation deep for typing to avoid typos, and shallow for gaming. Dual actuation feature is actually useful.",
+        "review_id": "RV000469"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "GiftBuyer",
+        "content": "Bought for my son who plays Valorant. He says it made him better. Expensive but he's happy.",
+        "review_id": "RV000472"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "LEDDead",
+        "content": "Several LEDs died after a year. Blue color stopped working on the WASD keys.",
+        "review_id": "RV000474"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "KeycapFan",
+        "content": "Stock keycaps are ABS and get shiny. I replaced them with PBT pudding keycaps and it looks way better.",
+        "review_id": "RV000476"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "SwitchLover",
+        "content": "Linear switches are incredibly smooth. No friction at all.",
+        "review_id": "RV000479"
+      }
+    ]
+  },
+  {
+    "product_name": "Keychron K6",
+    "product_id": "EX4370",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "MechHead",
+        "content": "Best entry-level mechanical keyboard. Hot-swappable feature lets me try different switches without soldering.",
+        "review_id": "RV000481"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "WristPain",
+        "content": "The keyboard is very thick/tall. You absolutely need a wrist rest or your hands will hurt.",
+        "review_id": "RV000484"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "Gamer",
+        "content": "Bluetooth latency is too high for competitive gaming. Only use it in wired mode for games.",
+        "review_id": "RV000487"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "RGBLover",
+        "content": "RGB effects are nice, plenty of modes. Not as bright as Razer but good enough.",
+        "review_id": "RV000489"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "Developer",
+        "content": "I code all day on this. The sound is satisfying. Battery life with RGB off lasts weeks.",
+        "review_id": "RV000492"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "ConnectionIssues",
+        "content": "Bluetooth keeps disconnecting randomly. Very frustrating when typing. Firmware update didn't fix it.",
+        "review_id": "RV000494"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "Traveler",
+        "content": "Portable enough to throw in a backpack. The USB-C port location on the side is a bit weird though.",
+        "review_id": "RV000496"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "HomeOffice",
+        "content": "Replaced my Magic Keyboard. The typing experience is infinitely better. Never going back to flat keys.",
+        "review_id": "RV000499"
+      }
+    ]
+  },
+  {
+    "product_name": "Razer BlackShark V2 Pro",
+    "product_id": "PO4467",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "EsportsPro",
+        "content": "The microphone on the 2023 version is insane. It sounds like a dedicated broadcast mic. Best wireless headset mic, period.",
+        "review_id": "RV000501"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "BigHead",
+        "content": "Clamping force is a bit tight for people with larger heads. Gives me a headache after 2 hours.",
+        "review_id": "RV000504"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "Audiofile",
+        "content": "Sound is too bass-heavy out of the box. You have to EQ it heavily to get clear mids.",
+        "review_id": "RV000507"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "Streamer",
+        "content": "The isolation is good enough that I don't hear my mechanical keyboard clicks while playing.",
+        "review_id": "RV000509"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "ProGamer",
+        "content": "FPS profiles tuned by pro players are actually useful. The Apex Legends profile is spot on.",
+        "review_id": "RV000512"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "DefectiveUnit",
+        "content": "Volume knob started crackling after a month. Razer support is making me jump through hoops.",
+        "review_id": "RV000514"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "BluetoothUser",
+        "content": "Having Bluetooth keeps it versatile. I can take a call on my phone while gaming on PC.",
+        "review_id": "RV000516"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "HappyUser",
+        "content": "Lightweight enough to wear all day. I work from home and game at night with these.",
+        "review_id": "RV000519"
+      }
+    ]
+  },
+  {
+    "product_name": "Elgato Stream Deck MK.2",
+    "product_id": "AF4564",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "StreamerLife",
+        "content": "Essential for streaming. Switching scenes and muting mic with a button press is seamless. Can't stream without it.",
+        "review_id": "RV000521"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "StandCritic",
+        "content": "The new fixed angle stand is worse than the adjustable one on the original model. Why remove features?",
+        "review_id": "RV000524"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "PriceHater",
+        "content": "$150 for 15 buttons is steep. There are cheaper alternatives now, or just use the mobile app.",
+        "review_id": "RV000527"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "StockTrader",
+        "content": "I use it to track stock tickers and execute trades. Very responsive.",
+        "review_id": "RV000529"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "GifLover",
+        "content": "You can put animated GIFs on the buttons! My desk looks so alive.",
+        "review_id": "RV000532"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "BuggySoft",
+        "content": "Software crashes constantly on Windows 11. Buttons stop working until I restart the app.",
+        "review_id": "RV000534"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "Gifted",
+        "content": "Received as a gift. Didn't think I needed it, now I use it every 5 minutes.",
+        "review_id": "RV000536"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "Developer",
+        "content": "I wrote a custom plugin for my workflow. The SDK is well documented.",
+        "review_id": "RV000539"
+      }
+    ]
+  },
+  {
+    "product_name": "Samsung T7 Shield SSD",
+    "product_id": "LW4661",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "VideoEditor",
+        "content": "I edit 4K footage directly off this drive. It's incredibly fast and doesn't throttle like the T5.",
+        "review_id": "RV000541"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "LintMagnet",
+        "content": "The rubber shell attracts dust and lint like crazy. It looks dirty immediately after taking it out of my pocket.",
+        "review_id": "RV000544"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "CableHater",
+        "content": "The included cables are too stiff and short. Hard to position the drive flat on the desk.",
+        "review_id": "RV000547"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "SpeedTest",
+        "content": "Hits close to the advertised 1000MB/s speeds on my PC. Very impressive for an external drive.",
+        "review_id": "RV000549"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "BackupKing",
+        "content": "Reliable. I've transferred terabytes of data and never had a corruption issue.",
+        "review_id": "RV000552"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "Defective",
+        "content": "Died after 3 months. Lost important data. Samsung recovery software couldn't help.",
+        "review_id": "RV000554"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "BlueFan",
+        "content": "The blue color is nice. Easy to spot in a dark bag.",
+        "review_id": "RV000556"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "ReviewerX",
+        "content": "This is the gold standard for portable SSDs. Fast, rugged, reliable.",
+        "review_id": "RV000559"
+      }
+    ]
+  },
+  {
+    "product_name": "WD Black SN850X",
+    "product_id": "WN4758",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "PS5Gamer",
+        "content": "Instantly recognized by my PS5. Loading times are identical or faster than the internal drive. Heatsink fits perfectly.",
+        "review_id": "RV000561"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "PriceWatcher",
+        "content": "Expensive per TB. Prices are dropping but still a premium over the SN770 for marginal gains.",
+        "review_id": "RV000564"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "HeatIssue",
+        "content": "Runs hot. If you buy the non-heatsink version, make sure your motherboard has good thermal armor.",
+        "review_id": "RV000567"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "EditorPro",
+        "content": "Scrubs through 8K timeline in DaVinci Resolve with zero lag. Great work drive.",
+        "review_id": "RV000569"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "Reliable",
+        "content": "WD reliability has never failed me. 5 year warranty is industry standard but good to have.",
+        "review_id": "RV000572"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "DOA",
+        "content": "Drive arrived dead on arrival. BIOS wouldn't recognize it. Replacement works but frustrating start.",
+        "review_id": "RV000574"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "StorageHoarder",
+        "content": "Got the 4TB version. Expensive investment but having my entire steam library installed is luxury.",
+        "review_id": "RV000576"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "ReviewerZ",
+        "content": "The king of Gen 4 drives. If you want the best, this is it.",
+        "review_id": "RV000579"
+      }
+    ]
+  },
+  {
+    "product_name": "Seagate One Touch HDD",
+    "product_id": "HE4855",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "BackupBasic",
+        "content": "Simple, cheap storage. Does exactly what it says. Plugged it in and started backing up immediately.",
+        "review_id": "RV000581"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "SpeedDemon",
+        "content": "Painfully slow for large transfers. Took 5 hours to move 1TB of data. Only buy for backups.",
+        "review_id": "RV000584"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "ClickOfDeath",
+        "content": "Started making a clicking noise after 6 months and then died. Recovery is expensive.",
+        "review_id": "RV000587"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "Reviewer123",
+        "content": "Comes with a 4-month Adobe Photography plan trial. Nice bonus for photographers.",
+        "review_id": "RV000589"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "OfficePro",
+        "content": "I have 5 of these for rotating backups. They are reliable workhorses.",
+        "review_id": "RV000592"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "Fragile",
+        "content": "Dropped it once from desk height onto carpet and it stopped working. Very fragile.",
+        "review_id": "RV000594"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "TechSaver",
+        "content": "Cheapest way to get 5TB of portable storage. Can't complain for the price.",
+        "review_id": "RV000596"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "ReliableBackup",
+        "content": "Mirroring software works in the background. Set it and forget it.",
+        "review_id": "RV000599"
+      }
+    ]
+  },
+  {
+    "product_name": "Anker PowerCore 20,000mAh",
+    "product_id": "SV4952",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "TravelerMike",
+        "content": "A beast of a battery. Charged my iPhone 15 Pro Max 4 times fully on a camping trip. Essential gear.",
+        "review_id": "RV000601"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "SlowCharge",
+        "content": "The power bank itself takes forever to recharge. You need to leave it plugged in overnight.",
+        "review_id": "RV000604"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "SafetyFirst",
+        "content": "Reliable. Never gets hot even when charging two devices at once. Trust Anker over no-name brands.",
+        "review_id": "RV000607"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "Minimalist",
+        "content": "Wish it had a built-in cable like some other models, but the capacity is unmatched for the size.",
+        "review_id": "RV000610"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "ReviewerX",
+        "content": "The LED wheel indicator is accurate. You know exactly how much juice is left.",
+        "review_id": "RV000613"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "Defective",
+        "content": "Stopped holding a charge after 2 months. It says it's full but drains in 5 minutes.",
+        "review_id": "RV000616"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "TabletUser",
+        "content": "Charges my iPad Pro almost as fast as the wall charger. Very impressive.",
+        "review_id": "RV000618"
+      }
+    ]
+  },
+  {
+    "product_name": "Baseus GaN 65W Charger",
+    "product_id": "DM5049",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "DigitalNomad",
+        "content": "This replaced my massive MacBook charger. It's tiny and charges my laptop and phone at the same time.",
+        "review_id": "RV000621"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "HotBrick",
+        "content": "Gets very hot when charging a laptop at full 65W speed. Uncomfortable to touch.",
+        "review_id": "RV000624"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "S24User",
+        "content": "Supports Samsung Super Fast Charging 2.0! My S24 Ultra charges lightning fast.",
+        "review_id": "RV000627"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "ResetIssue",
+        "content": "When you plug in a second device, it briefly disconnects the first one to recalibrate power. Annoying but normal.",
+        "review_id": "RV000630"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "Sparky",
+        "content": "Sparked when I plugged it in and died immediately. Scary quality control.",
+        "review_id": "RV000633"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "CableIncluded",
+        "content": "Some bundles come with a 100W cable which is nice. Make sure you check which version you buy.",
+        "review_id": "RV000635"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "HappyBuyer",
+        "content": "Works internationally (100-240V). Just need a plug adapter. My go-to travel charger.",
+        "review_id": "RV000638"
+      }
+    ]
+  },
+  {
+    "product_name": "Ugreen 100W USB-C Hub",
+    "product_id": "OD5146",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "MacBookProUser",
+        "content": "Essential dongle for MacBook users. The HDMI supports 4K 60Hz which is smooth for my external monitor.",
+        "review_id": "RV000641"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "HeatWarn",
+        "content": "Gets quite warm to the touch during use, but hasn't failed yet. Aluminum casing dissipates heat well I guess.",
+        "review_id": "RV000644"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "WorkFromHome",
+        "content": "Turned my laptop into a workstation. Keyboard, mouse, monitor, and internet all through one plug.",
+        "review_id": "RV000647"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "HzLimit",
+        "content": "Make sure your laptop supports DP 1.4, otherwise HDMI is limited to 4K 30Hz which is laggy.",
+        "review_id": "RV000650"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "ConnectionDrop",
+        "content": "HDMI port flickers randomly. Tried different cables and monitors. Defective unit.",
+        "review_id": "RV000653"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "Techie",
+        "content": "USB 3.0 speeds are good. Transferring files to external SSD hits decent speeds.",
+        "review_id": "RV000655"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "ITGuy",
+        "content": "Deploying these to all our staff. reliable and driver-free installation on Windows and Mac.",
+        "review_id": "RV000658"
+      }
+    ]
+  },
+  {
+    "product_name": "TP-Link Archer AX72",
+    "product_id": "ZU5243",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "SpeedFreak",
+        "content": "Huge upgrade from my ISP router. WiFi 6 speeds are blazing fast. Getting full gigabit over wifi near the router.",
+        "review_id": "RV000661"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "DesignCritic",
+        "content": "It's ugly. Looks like a spider or a spaceship upside down. Hard to hide in the living room.",
+        "review_id": "RV000664"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "Overheat",
+        "content": "My unit runs very hot. The ventilation doesn't seem adequate. Had to put a small fan on it.",
+        "review_id": "RV000667"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "Techie",
+        "content": "OneMesh support is great. Added a range extender and it created a seamless mesh network.",
+        "review_id": "RV000669"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "VRGamer",
+        "content": "Works perfectly for AirLink with my Quest 3. Dedicated 5GHz band is stable and fast.",
+        "review_id": "RV000672"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "Disconnects",
+        "content": "5GHz band keeps dropping connection every hour. Firmware update didn't fix it. Returning.",
+        "review_id": "RV000674"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "WallMount",
+        "content": "Has wall mount holes on the bottom. Mounted it high up for better signal.",
+        "review_id": "RV000676"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "SignalStrong",
+        "content": "Beamforming works. I get signal even in the backyard now.",
+        "review_id": "RV000679"
+      }
+    ]
+  },
+  {
+    "product_name": "Google Nest WiFi Pro",
+    "product_id": "KL5340",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "GoogleFan",
+        "content": "WiFi 6E is incredibly fast if you have compatible devices (like Pixel 8). The mesh network is seamless.",
+        "review_id": "RV000681"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "AssistantMissing",
+        "content": "Disappointed that these points don't act as smart speakers like the previous generation. No Google Assistant built-in.",
+        "review_id": "RV000684"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "PortLimit",
+        "content": "Only 2 ethernet ports per unit? And one is for WAN? Needs a switch if you have wired devices.",
+        "review_id": "RV000687"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "SpeedTest",
+        "content": "Consistent speeds throughout the house. No more buffering in the bedroom.",
+        "review_id": "RV000689"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "EcoFriendly",
+        "content": "Made with recycled materials. Nice to see Google caring about sustainability.",
+        "review_id": "RV000692"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "Disconnects",
+        "content": "Mesh connection keeps dropping. The nodes lose connection to the main router constantly.",
+        "review_id": "RV000694"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "Placement",
+        "content": "Sensitive to placement. You need line of sight for best backhaul performance.",
+        "review_id": "RV000696"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "WorkFromHome",
+        "content": "Video calls are stable now. Prioritize Device feature is useful for important Zoom meetings.",
+        "review_id": "RV000699"
+      }
+    ]
+  },
+  {
+    "product_name": "Xiaomi Smart Camera C400",
+    "product_id": "VC5437",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "HomeMonitor",
+        "content": "The 2.5K resolution is noticeably sharper than my old 1080p cameras. I can zoom in and read text on a box across the room.",
+        "review_id": "RV000701"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "CloudSkeptic",
+        "content": "Good camera but the cloud storage subscription is annoying. Just use a microSD card.",
+        "review_id": "RV000704"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "PrivacyConcern",
+        "content": "Server connection times out occasionally. Makes me worry about where the data is going.",
+        "review_id": "RV000707"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "AppUser",
+        "content": "The app is user friendly. Timeline playback is smooth, easy to find specific events.",
+        "review_id": "RV000709"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "DesignLover",
+        "content": "Minimalist white design looks good on the shelf. Doesn't look like a scary surveillance eye.",
+        "review_id": "RV000712"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "Defective",
+        "content": "Motor stopped working after 3 months. Now it's stuck looking at the ceiling.",
+        "review_id": "RV000714"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "SmartHome",
+        "content": "Works well with my other Xiaomi sensors. I set it to record when the door sensor opens.",
+        "review_id": "RV000716"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "StorageFan",
+        "content": "Supports up to 256GB SD card. That's weeks of footage without deleting.",
+        "review_id": "RV000719"
+      }
+    ]
+  },
+  {
+    "product_name": "Ezviz C6N 1080P",
+    "product_id": "GT5534",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "BudgetKing",
+        "content": "Cheapest PTZ camera that actually works well. Smart tracking follows my toddler around the room perfectly.",
+        "review_id": "RV000721"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "AppAds",
+        "content": "The hardware is good but the app has pop-up ads for their cloud service. Very annoying.",
+        "review_id": "RV000724"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "WiFiIssue",
+        "content": "Only supports 2.4GHz WiFi. My mesh network struggled to connect to it initially.",
+        "review_id": "RV000727"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "AudioTalk",
+        "content": "Two-way talk is a bit tinny but works for telling the dog to get off the couch.",
+        "review_id": "RV000729"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "StorageSaver",
+        "content": "H.265 video compression saves so much space on the SD card. Brilliant feature.",
+        "review_id": "RV000732"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "Bricked",
+        "content": "Failed a firmware update and now it won't turn on. Support is non-existent.",
+        "review_id": "RV000734"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "HappyUser",
+        "content": "Ethernet port on the back! A rarity these days. Wired connection is rock solid.",
+        "review_id": "RV000736"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "ReviewerX",
+        "content": "Privacy shutter physically covers the lens. I trust that more than a software switch.",
+        "review_id": "RV000739"
+      }
+    ]
+  },
+  {
+    "product_name": "Philips Smart LED Bulb",
+    "product_id": "RK5631",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "HueFan",
+        "content": "Best in class. The color accuracy is superior to cheaper brands. Setup with the Hue Bridge is instant.",
+        "review_id": "RV000741"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "PriceCritic",
+        "content": "Way too expensive. You are paying for the brand. Govee or Wiz lights are much cheaper.",
+        "review_id": "RV000744"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "BluetoothUser",
+        "content": "Bluetooth connection (without Bridge) is flaky. Sometimes the app can't find the bulb.",
+        "review_id": "RV000747"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "Techie",
+        "content": "Zigbee mesh network means they don't clog up my WiFi. Fast response times.",
+        "review_id": "RV000749"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "AppleUser",
+        "content": "HomeKit integration is flawless. I control everything from Control Center on my iPhone.",
+        "review_id": "RV000752"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "BuzzingSound",
+        "content": "One bulb started making a high pitched buzzing noise when dimmed. annoying.",
+        "review_id": "RV000754"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "MovieBuff",
+        "content": "Great for home theater. I dim them to a deep blue when the movie starts.",
+        "review_id": "RV000756"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "Designer",
+        "content": "The range of whites (warm to cool) is excellent for photography lighting.",
+        "review_id": "RV000759"
+      }
+    ]
+  },
+  {
+    "product_name": "Xiaomi Mi Air Purifier 4",
+    "product_id": "CB5728",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "AllergySufferer",
+        "content": "Life saver for hay fever. I wake up without a stuffy nose for the first time in years.",
+        "review_id": "RV000761"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "FilterCost",
+        "content": "The unit is cheap, but replacement filters are pricey. Factor that into your budget.",
+        "review_id": "RV000764"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "AppIssue",
+        "content": "Region lock on the app is annoying. Had to reset my server to Singapore to get it to pair.",
+        "review_id": "RV000767"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "EasyMaintenance",
+        "content": "Changing the filter is super easy. The magnetic back door just pops off.",
+        "review_id": "RV000769"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "NegativeIon",
+        "content": "The negative ion generator makes the air feel fresh, like after a rainstorm.",
+        "review_id": "RV000772"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "RattleNoise",
+        "content": "Fan started making a rattling noise after 6 months. Bearing issue?",
+        "review_id": "RV000774"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "ValuePick",
+        "content": "Best performance per dollar. You can pay $600 for a Dyson or get this for $150.",
+        "review_id": "RV000776"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "HappyBuyer",
+        "content": "Works with Alexa. 'Alexa, turn on the air purifier' works every time.",
+        "review_id": "RV000779"
+      }
+    ]
+  },
+  {
+    "product_name": "Dyson V15 Detect",
+    "product_id": "NS5825",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "CleanFreak",
+        "content": "The green laser is horrifyingly good. It shows you dust you didn't know existed. My floors have never been cleaner.",
+        "review_id": "RV000781"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "HeavyHand",
+        "content": "It is heavy. My wrist gets tired after vacuuming the whole house. You have to hold the trigger down constantly.",
+        "review_id": "RV000784"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "CarDetailer",
+        "content": "Powerful enough to detail my car. The attachments are high quality.",
+        "review_id": "RV000787"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "HardFloorUser",
+        "content": "The Fluffy Optic head is amazing for hardwood. It buffs the floor while cleaning.",
+        "review_id": "RV000790"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "HomeOwner",
+        "content": "Smart suction adjustment works. You can hear it rev up when it hits a rug.",
+        "review_id": "RV000793"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "CarpetUser",
+        "content": "Deep cleans carpets really well. The bin fills up fast though because it picks up so much.",
+        "review_id": "RV000796"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "LaserFan",
+        "content": "I turn off the lights just to use the laser. It makes cleaning a game.",
+        "review_id": "RV000799"
+      }
+    ]
+  },
+  {
+    "product_name": "Roborock S8 Pro Ultra",
+    "product_id": "YJ5922",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "LazyCleaner",
+        "content": "Life changing. It mops, vacuums, washes the mop, dries the mop, and empties the dust. I haven't touched a broom in months.",
+        "review_id": "RV000801"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "PriceShock",
+        "content": "It works well, but $1600? That's more than my first car. It's a luxury item for sure.",
+        "review_id": "RV000804"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "MaintenanceHater",
+        "content": "The dock gets dirty and you still have to clean the water filter manually. Not completely hands-off.",
+        "review_id": "RV000807"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "CarpetUser",
+        "content": "It lifts the mop when it hits carpet so it doesn't get them wet. Very smart engineering.",
+        "review_id": "RV000809"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "AutomationFan",
+        "content": "Integration with Home Assistant is possible. I have it triggered when I leave the house.",
+        "review_id": "RV000812"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "ErrorCodes",
+        "content": "Keeps giving 'Water Tank Empty' error even when full. Support is slow to respond.",
+        "review_id": "RV000814"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "WhiteDesign",
+        "content": "The white version looks clean and modern. Hides dust better than the black one.",
+        "review_id": "RV000816"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "ReviewerZ",
+        "content": "The warm air drying for the mop prevents mold and smells. Essential feature.",
+        "review_id": "RV000819"
+      }
+    ]
+  },
+  {
+    "product_name": "Instant Pot Duo 7-in-1",
+    "product_id": "JA6019",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "BusyCook",
+        "content": "I use this everyday. Frozen chicken to dinner in 20 minutes. Just set it and forget it.",
+        "review_id": "RV000821"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "ConfusedUser",
+        "content": "So many buttons. The manual is confusing. I burned my first meal because of the sealing valve.",
+        "review_id": "RV000824"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "SmellIssue",
+        "content": "The silicone ring retains odors. My cheesecake tasted like last week's curry. Buy extra rings.",
+        "review_id": "RV000827"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "SlowCooker",
+        "content": "It works as a slow cooker, but heating is from the bottom only. Not as good as a CrockPot for that.",
+        "review_id": "RV000829"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "SafetyFirst",
+        "content": "Much safer than old pressure cookers. The lid locks automatically and won't open under pressure.",
+        "review_id": "RV000832"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "DefectiveLid",
+        "content": "Steam leaks from the side of the lid. Replaced gasket but still leaks. Defective unit.",
+        "review_id": "RV000834"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "SautéFeature",
+        "content": "Love that I can sauté onions in the same pot before adding liquid. Less dishes to wash.",
+        "review_id": "RV000836"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "Vegetarian",
+        "content": "Cooks dried beans in no time without soaking. Game changer for vegetarian diets.",
+        "review_id": "RV000839"
+      }
+    ]
+  },
+  {
+    "product_name": "Sharp Healsio Air Fryer",
+    "product_id": "UR6116",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "HealthyEater",
+        "content": "Superheated steam technology is amazing. It crisps food while keeping the inside juicy. Much better than regular air fryers.",
+        "review_id": "RV000841"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "CounterSpace",
+        "content": "It is HUGE. Takes up a lot of counter space. Make sure you measure before buying.",
+        "review_id": "RV000844"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "SlowCook",
+        "content": "Takes longer to preheat than my Ninja air fryer. Not for people in a rush.",
+        "review_id": "RV000847"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "DesignFan",
+        "content": "Looks very premium with the red and black finish. Matches my other appliances.",
+        "review_id": "RV000849"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "SteakLover",
+        "content": "Cooks steak perfectly without smoke filling the kitchen. Fat renders beautifully.",
+        "review_id": "RV000852"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "BrokenUnit",
+        "content": "Water pump failed after 6 months. Steam function stopped working.",
+        "review_id": "RV000854"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "MenuUser",
+        "content": "Lots of presets for different foods. The 'Fried Chicken' mode is my go-to.",
+        "review_id": "RV000856"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "EggLover",
+        "content": "Soft boiled eggs turn out consistent every time.",
+        "review_id": "RV000859"
+      }
+    ]
+  },
+  {
+    "product_name": "Xiaomi Mijia Smart Kettle Pro",
+    "product_id": "FI6213",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "TeaLover",
+        "content": "Being able to set the exact temperature for Green Tea (80C) is amazing. No more burnt tea leaves.",
+        "review_id": "RV000861"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "BluetoothRange",
+        "content": "It uses Bluetooth, not WiFi. So you have to be close to it to control it with the app.",
+        "review_id": "RV000864"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "PlugIssue",
+        "content": "Came with a Chinese plug. Had to buy an adapter. Seller should have mentioned this.",
+        "review_id": "RV000867"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "StainlessSteel",
+        "content": "Interior is 304 stainless steel. Easy to clean and no plastic taste in the water.",
+        "review_id": "RV000869"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "Techie",
+        "content": "SCR soundproofing really works. It's much quieter than my old kettle.",
+        "review_id": "RV000872"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "Defective",
+        "content": "Thermostat broke after 3 months. It just keeps boiling until the water is gone.",
+        "review_id": "RV000874"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "DisplayFan",
+        "content": "The OLED screen showing real-time temperature is very satisfying to watch.",
+        "review_id": "RV000876"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "HappyUser",
+        "content": "Simple two-button interface. You don't need the app to use the basic features.",
+        "review_id": "RV000879"
+      }
+    ]
+  },
+  {
+    "product_name": "Panasonic Nanoe Hair Dryer",
+    "product_id": "QZ6310",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "FrizzyHair",
+        "content": "The Nanoe technology is real! My hair is visibly smoother and less frizzy compared to my old Conair.",
+        "review_id": "RV000881"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "HeavyWeight",
+        "content": "It is bulky and heavy. My arm gets tired holding it up for 15 minutes.",
+        "review_id": "RV000884"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "PriceHater",
+        "content": "Expensive. I don't see a huge difference compared to a $50 ion dryer.",
+        "review_id": "RV000887"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "Traveler",
+        "content": "It folds up! Makes it easier to pack in a suitcase, though it's still a bit large.",
+        "review_id": "RV000889"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "HealthyHair",
+        "content": "Does not damage my hair. The temperature monitoring prevents overheating.",
+        "review_id": "RV000892"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "Sparking",
+        "content": "Started smelling like burning plastic and sparked after 1 year. Unsafe.",
+        "review_id": "RV000894"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "FilterClean",
+        "content": "The filter on the back is removable and easy to clean out dust.",
+        "review_id": "RV000896"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "FineHair",
+        "content": "Adds volume to my fine hair without making it fly away. The ions actually work.",
+        "review_id": "RV000899"
+      }
+    ]
+  },
+  {
+    "product_name": "Kindle Paperwhite 11th Gen",
+    "product_id": "BQ6407",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "BookWorm",
+        "content": "The bigger 6.8-inch screen is perfect. Warm light adjustment makes reading at night so comfortable for my eyes.",
+        "review_id": "RV000901"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "PowerButton",
+        "content": "The power button is on the bottom. I accidentally turn it off when resting it on my pinky.",
+        "review_id": "RV000904"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "Minimalist",
+        "content": "My whole library in 6 ounces. The flush front screen design looks sleek and is easy to clean.",
+        "review_id": "RV000907"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "NightOwl",
+        "content": "Dark mode is excellent. White text on black background is perfect for reading in bed.",
+        "review_id": "RV000910"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "Traveler",
+        "content": "Fits in my jacket pocket. I take it everywhere. The backlight is even and bright.",
+        "review_id": "RV000913"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "DeadPixel",
+        "content": "Screen had a bright stuck pixel right in the middle. Distracting. Returned for replacement.",
+        "review_id": "RV000915"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "EcoFriendly",
+        "content": "Made with recycled plastics. Packaging was frustration-free and 100% recyclable.",
+        "review_id": "RV000917"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "HappyUser",
+        "content": "The best e-reader on the market. Simple, focused, and effective.",
+        "review_id": "RV000920"
+      }
+    ]
+  },
+  {
+    "product_name": "Nintendo Switch OLED",
+    "product_id": "MH6504",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "ZeldaFan",
+        "content": "The OLED screen is gorgeous! Colors pop and blacks are deep. Tears of the Kingdom looks incredible on handheld.",
+        "review_id": "RV000921"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "TechCritic",
+        "content": "Still 720p resolution in 2024? Games look jagged compared to phones. Nintendo needs a 4K Switch.",
+        "review_id": "RV000924"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "DriftIssue",
+        "content": "Joy-Con drift is still a thing. My left stick started drifting after 3 months. Frustrating.",
+        "review_id": "RV000927"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "Upgrader",
+        "content": "Worth the upgrade from V1 Switch if you play handheld a lot. If you play docked, save your money.",
+        "review_id": "RV000929"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "FamilyFun",
+        "content": "Mario Kart on the big screen is timeless fun. The OLED model fits perfectly in the old dock too.",
+        "review_id": "RV000932"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "GreenTint",
+        "content": "My screen has a noticeable green tint at low brightness. Quality control lottery.",
+        "review_id": "RV000935"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "Performance",
+        "content": "Hardware is showing its age. Framerate drops in newer games like Pokemon Scarlet.",
+        "review_id": "RV000938"
+      }
+    ]
+  },
+  {
+    "product_name": "PlayStation 5 Slim",
+    "product_id": "XY6601",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "SonyPony",
+        "content": "Much smaller than the original PS5. Fits in my entertainment center now! Spider-Man 2 loads instantly.",
+        "review_id": "RV000941"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "StandHater",
+        "content": "Doesn't come with a vertical stand? That's sold separately for $30? Greedy move Sony.",
+        "review_id": "RV000944"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "DesignCritic",
+        "content": "The split plate design looks cheap. The glossy top scratches if you breathe on it.",
+        "review_id": "RV000947"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "VRUser",
+        "content": "Works perfectly with PSVR2. Gran Turismo 7 in VR is a life changing experience.",
+        "review_id": "RV000949"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "Exclusives",
+        "content": "PlayStation exclusives are the best. God of War and Horizon alone make the console worth it.",
+        "review_id": "RV000952"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "CoilWhine",
+        "content": "Loud coil whine buzzing sound when playing graphics heavy games. Very annoying.",
+        "review_id": "RV000954"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "AudioPhile",
+        "content": "3D Audio with headphones is great. Directional sound helps in shooters.",
+        "review_id": "RV000956"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "Reviewer123",
+        "content": "Best console generation yet. Fast, beautiful, and fun.",
+        "review_id": "RV000959"
+      }
+    ]
+  },
+  {
+    "product_name": "Xbox Series X",
+    "product_id": "IP6698",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "GamePassFan",
+        "content": "Game Pass Ultimate is the best deal in gaming. Hundreds of games for a monthly fee. Console pays for itself.",
+        "review_id": "RV000961"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "ExclusiveLack",
+        "content": "Great hardware, but lacks the exclusive games library that Sony has. Starfield was just okay.",
+        "review_id": "RV000964"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "StorageCost",
+        "content": "Proprietary expansion cards are way too expensive compared to standard M.2 SSDs on PS5.",
+        "review_id": "RV000967"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "MediaCenter",
+        "content": "Supports Dolby Vision and Atmos for games and movies. Great centerpiece for home theater.",
+        "review_id": "RV000969"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "CloudGamer",
+        "content": "Cloud gaming integration is seamless. I can try games before downloading them.",
+        "review_id": "RV000972"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "BrokenHDMI",
+        "content": "HDMI port stopped working after moving the console once. Seems fragile.",
+        "review_id": "RV000974"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "Ecosystem",
+        "content": "Integration with PC is great. Saves sync automatically between my computer and Xbox.",
+        "review_id": "RV000976"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "ReviewerZ",
+        "content": "Solid build quality. Heavy and dense. Feels like a premium product.",
+        "review_id": "RV000979"
+      }
+    ]
+  },
+  {
+    "product_name": "Meta Quest 3",
+    "product_id": "TG6795",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "VREnthusiast",
+        "content": "The pancake lenses are a huge upgrade. Edge-to-edge clarity is amazing compared to Quest 2. Passthrough is clear enough to read phone.",
+        "review_id": "RV000981"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "BatteryWoes",
+        "content": "Battery life is short, maybe 1.5 to 2 hours. You definitely need the elite strap with battery or a power bank.",
+        "review_id": "RV000984"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "StrapHater",
+        "content": "The stock cloth strap is terrible and uncomfortable. Adjusting it is a pain. Plan to spend extra on a 3rd party strap.",
+        "review_id": "RV000987"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "FitnessFreak",
+        "content": "Supernatural and Beat Saber look crisp. The depth sensor makes room setup automatic and accurate.",
+        "review_id": "RV000989"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "TechReviewer",
+        "content": "The Snapdragon XR2 Gen 2 chip is powerful. Games load fast and have better textures/lighting.",
+        "review_id": "RV000992"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "DeadPixel",
+        "content": "Stuck green pixel in the right eye upon unboxing. Quality control needs to be better.",
+        "review_id": "RV000994"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "SoundCritic",
+        "content": "Built-in audio is louder and has more bass, but still leaks sound. Headphones are best for privacy.",
+        "review_id": "RV000996"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "UpgradeWorth",
+        "content": "If you have a Quest 2, upgrade for the lenses alone. The sweet spot is huge.",
+        "review_id": "RV000999"
+      }
+    ]
+  },
+  {
+    "product_name": "Apple Vision Pro",
+    "product_id": "EX6892",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "TechInnovator",
+        "content": "The eye tracking is telepathic. You look at something and tap, and it works. The resolution is indistinguishable from reality.",
+        "review_id": "RV001001"
+      },
+      {
+        "rating": 3,
+        "source": "Amazon",
+        "reviewer_name": "HeavyHead",
+        "content": "It is heavy. After 45 minutes, my face hurts. You definitely need the Dual Loop Band for support.",
+        "review_id": "RV001004"
+      },
+      {
+        "rating": 2,
+        "source": "Amazon",
+        "reviewer_name": "PriceShock",
+        "content": "$3500 is insane. It's a cool toy, but not worth the price of a used car. Returned it.",
+        "review_id": "RV001007"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "PersonaUser",
+        "content": "Personas are getting better with updates. Still a bit uncanny valley, but usable for FaceTime.",
+        "review_id": "RV001009"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "SpatialVideo",
+        "content": "Recorded spatial video of my kids. Watching it back made me emotional. It captures presence perfectly.",
+        "review_id": "RV001012"
+      },
+      {
+        "rating": 1,
+        "source": "Amazon",
+        "reviewer_name": "CrackGate",
+        "content": "Front glass developed a crack down the middle spontaneously. Apple Care is a must.",
+        "review_id": "RV001014"
+      },
+      {
+        "rating": 4,
+        "source": "Amazon",
+        "reviewer_name": "Passthrough",
+        "content": "Passthrough is the best consumer grade ever, but still has motion blur when you move your head fast.",
+        "review_id": "RV001016"
+      },
+      {
+        "rating": 5,
+        "source": "Amazon",
+        "reviewer_name": "FutureTech",
+        "content": "This is the V1 of the future. It feels like using the first iPhone. Magical.",
+        "review_id": "RV001019"
+      }
+    ]
+  }
+]

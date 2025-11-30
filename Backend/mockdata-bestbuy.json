@@ -1,0 +1,2604 @@
+[
+  {
+    "product_name": "iPhone 15 Pro Max",
+    "product_id": "AF2042",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "Mike T.",
+        "content": "Great phone, super fast processor. The action button is cool but I forget to use it. Battery life is good, not great.",
+        "review_id": "RV000002"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "Jessica Alba",
+        "content": "The 5x telephoto lens is crisp. Portrait mode looks like a DSLR photo now. Expensive, but worth every penny.",
+        "review_id": "RV000005"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "Linda K.",
+        "content": "Switched from Android. The transition was smooth. I love the ecosystem, but charging speed is still slower than Samsung.",
+        "review_id": "RV000008"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "Amanda B.",
+        "content": "Perfect for content creation. ProRes video recording directly to an external SSD is a lifesaver for my storage.",
+        "review_id": "RV000012"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "Tom H.",
+        "content": "Good phone but IOS 17 has been a bit buggy for me. Waiting for an update to fix the keyboard lag.",
+        "review_id": "RV000013"
+      },
+      {
+        "rating": 2,
+        "source": "BestBuy",
+        "reviewer_name": "Susan M.",
+        "content": "Why is it so expensive? I don't see the value over the regular iPhone 15 aside from the zoom.",
+        "review_id": "RV000017"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "Oliver Q.",
+        "content": "Finally upgraded from an iPhone X. The difference is night and day. Everything is instant.",
+        "review_id": "RV000020"
+      }
+    ]
+  },
+  {
+    "product_name": "Samsung Galaxy S24 Ultra",
+    "product_id": "LW2139",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "SamsungFan12",
+        "content": "Galaxy AI is the future. Circle to Search is so intuitive I use it 10 times a day. Best display on the market.",
+        "review_id": "RV000022"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "TechSavvy",
+        "content": "Good hardware, but the camera shutter lag is still there when taking photos of moving kids or pets.",
+        "review_id": "RV000025"
+      },
+      {
+        "rating": 2,
+        "source": "BestBuy",
+        "reviewer_name": "AppleConvert",
+        "content": "Tried to switch from iPhone but Android is too messy for me. The hardware is nice though.",
+        "review_id": "RV000028"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "GamerX",
+        "content": "Snapdragon 8 Gen 3 is a monster. Emulation and native Android games run perfectly cool.",
+        "review_id": "RV000031"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "Natasha R.",
+        "content": "Love the customization options in One UI. Can make the phone look exactly how I want.",
+        "review_id": "RV000034"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "Clint B.",
+        "content": "Best productivity phone hands down. Multi-window multitasking works flawlessly.",
+        "review_id": "RV000037"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "Loki L.",
+        "content": "It's basically the S23 Ultra with a flat screen and AI gimmicks. Not worth the upgrade if you have last year's model.",
+        "review_id": "RV000040"
+      }
+    ]
+  },
+  {
+    "product_name": "Xiaomi 14 Ultra",
+    "product_id": "WN2236",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "PhotographyPro",
+        "content": "The photography kit grip makes it feel like a real camera. Dynamic range is superior to Samsung and Apple.",
+        "review_id": "RV000042"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "GadgetHead",
+        "content": "HyperOS is a nice improvement over MIUI. Much smoother animations. The leather back feels premium.",
+        "review_id": "RV000046"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "MobileGamer",
+        "content": "Fast charging is insane. 90W charging fills it up while I take a shower.",
+        "review_id": "RV000049"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "VideoMaster",
+        "content": "Log video recording gives me so much flexibility in post-production. A pocket cinema camera.",
+        "review_id": "RV000052"
+      },
+      {
+        "rating": 1,
+        "source": "BestBuy",
+        "reviewer_name": "UnluckyOne",
+        "content": "My unit had fogging inside the camera lens when going from cold to warm environments.",
+        "review_id": "RV000055"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "Clark K.",
+        "content": "The ultra-wide camera is actually good quality, not just an afterthought like on other phones.",
+        "review_id": "RV000058"
+      }
+    ]
+  },
+  {
+    "product_name": "Google Pixel 8 Pro",
+    "product_id": "HE2333",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "Sarah Connor",
+        "content": "Great camera, especially for skin tones. Real Tone works wonders. Battery life is okay, but not as good as the S24 Ultra.",
+        "review_id": "RV000062"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "Emily Blunt",
+        "content": "Best Take feature is a lifesaver for group photos. Finally, everyone is looking at the camera and smiling!",
+        "review_id": "RV000065"
+      },
+      {
+        "rating": 2,
+        "source": "BestBuy",
+        "reviewer_name": "UnhappyUser",
+        "content": "Fingerprint sensor is still optical, not ultrasonic. It flashes bright light at night which is annoying.",
+        "review_id": "RV000068"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "Greg M.",
+        "content": "Assistant with Bard is very helpful. It feels much smarter than Siri. Dictation is flawlessly accurate.",
+        "review_id": "RV000071"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "Chris Evans",
+        "content": "A very smart smartphone. It predicts what I need. But the modem sometimes struggles in low signal areas.",
+        "review_id": "RV000074"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "Tom Holland",
+        "content": "The AI wallpapers are so fun to generate. Design is unique, you know it's a Pixel immediately.",
+        "review_id": "RV000077"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "AverageJoe",
+        "content": "It's fine. Nothing ground-breaking compared to the Pixel 7 Pro aside from the flat screen.",
+        "review_id": "RV000080"
+      }
+    ]
+  },
+  {
+    "product_name": "MacBook Pro 14\" M3",
+    "product_id": "SV2430",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "CreativePro",
+        "content": "Space Black is gorgeous and actually reduces fingerprints significantly. The display is the best on any laptop.",
+        "review_id": "RV000082"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "CodeMaster",
+        "content": "Compiles my code instantly. The fan never turns on even under load. Silence is golden.",
+        "review_id": "RV000085"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "WindowsUser",
+        "content": "Great hardware, but MacOS window management drives me crazy. Had to install 3rd party apps to fix it.",
+        "review_id": "RV000088"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "VideoEditor",
+        "content": "Rendering 4K footage is faster than my desktop. The SD card slot is a must-have for me. Thanks Apple for keeping it.",
+        "review_id": "RV000091"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "GamerDad",
+        "content": "Gaming is getting better on Mac. Baldur's Gate 3 runs surprisingly well on the M3 chip.",
+        "review_id": "RV000094"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "Alice W.",
+        "content": "Build quality is unmatched. The aluminum unibody feels so solid and premium.",
+        "review_id": "RV000097"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "NeutralObs",
+        "content": "It's a MacBook. It works. It's reliable. It retains resale value. Safe purchase.",
+        "review_id": "RV000100"
+      }
+    ]
+  },
+  {
+    "product_name": "Dell XPS 13 Plus",
+    "product_id": "DM2527",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "Minimalist",
+        "content": "The most beautiful laptop I have ever seen. The invisible trackpad is futuristic and works surprisingly well.",
+        "review_id": "RV000101"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "DesignLover",
+        "content": "The lattice-free keyboard looks amazing and feels great to type on. Key travel is shallow but crisp.",
+        "review_id": "RV000105"
+      },
+      {
+        "rating": 1,
+        "source": "BestBuy",
+        "reviewer_name": "PortHater",
+        "content": "Only two USB-C ports and no headphone jack?! Courageous but stupid. Dongle life is annoying.",
+        "review_id": "RV000108"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "PracticalGuy",
+        "content": "Takes a while to get used to the trackpad area since there are no borders. Misclicked a lot the first week.",
+        "review_id": "RV000111"
+      },
+      {
+        "rating": 2,
+        "source": "BestBuy",
+        "reviewer_name": "BatteryDrain",
+        "content": "Battery drains way too fast on the 4K model. I only get 4 hours. Stick to the FHD+ screen.",
+        "review_id": "RV000114"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "AudioFile",
+        "content": "Speakers are surprisingly loud for such a small device. Better than most Windows laptops.",
+        "review_id": "RV000116"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "SoftDev",
+        "content": "Handles VS Code and light compiling well. Just don't push it too hard or the fans get loud.",
+        "review_id": "RV000119"
+      }
+    ]
+  },
+  {
+    "product_name": "Lenovo Legion 7",
+    "product_id": "OD2624",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "ContentCreator",
+        "content": "The screen color accuracy is surprisingly good for a gaming laptop. Great for editing video on the go.",
+        "review_id": "RV000122"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "CoolRunnings",
+        "content": "Thermal management is top tier. Vapor chamber cooling works wonders. Keyboard stays cool while gaming.",
+        "review_id": "RV000125"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "CodeNinja",
+        "content": "16:10 aspect ratio is great for coding. Key travel is deep and satisfying. Trackpad is decent.",
+        "review_id": "RV000128"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "ValueHunter",
+        "content": "Expensive, but you get what you pay for. Specs are maxed out. Future proof for at least 3 years.",
+        "review_id": "RV000131"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "VideoPro",
+        "content": "Render times are super fast thanks to the high wattage GPU. A mobile workstation disguised as a gaming laptop.",
+        "review_id": "RV000134"
+      },
+      {
+        "rating": 1,
+        "source": "BestBuy",
+        "reviewer_name": "DefectiveUnit",
+        "content": "Motherboard died after 3 months. Lenovo support was slow to respond. Very frustrated.",
+        "review_id": "RV000137"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "Techie",
+        "content": "Great IO selection. USB-C, HDMI 2.1, Ethernet. Don't need any dongles at all.",
+        "review_id": "RV000140"
+      }
+    ]
+  },
+  {
+    "product_name": "Asus ROG Strix G16",
+    "product_id": "ZU2721",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "FpsChaser",
+        "content": "The 240Hz Nebula display is buttery smooth. Colors pop. Only downside is the plastic build.",
+        "review_id": "RV000142"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "CoolDude",
+        "content": "The cooling system with three fans really works. GPU stays under 80C even during long sessions.",
+        "review_id": "RV000145"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "EsportsPro",
+        "content": "Input lag is non-existent. Keyboard feels fast and responsive. Perfect for competitive Valorant.",
+        "review_id": "RV000148"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "DesignCritic",
+        "content": "Too 'gamery' looking for my taste. The WASD clear keycaps are a bit tacky.",
+        "review_id": "RV000151"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "RogFan",
+        "content": "Armoury Crate software gives you full control. You can tweak fan curves and power limits easily.",
+        "review_id": "RV000154"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "PerformanceKing",
+        "content": "The combination of i9 and RTX 4070 is the sweet spot. Crushes AAA titles.",
+        "review_id": "RV000157"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "LaptopUser",
+        "content": "Fast boot times. WiFi 6E is super fast for downloading large games on Steam.",
+        "review_id": "RV000160"
+      }
+    ]
+  },
+  {
+    "product_name": "MSI Raider GE78",
+    "product_id": "KL2818",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "PowerUser",
+        "content": "Desktop level performance. The i9-13980HX eats multi-core workloads for breakfast. Cinebench scores are insane.",
+        "review_id": "RV000162"
+      },
+      {
+        "rating": 2,
+        "source": "BestBuy",
+        "reviewer_name": "QuietSeeker",
+        "content": "The fans are obnoxiously loud even when idle. I tried adjusting curves but it's still noisy.",
+        "review_id": "RV000165"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "RichKid",
+        "content": "Price is high but you get the best components available. No compromises on specs.",
+        "review_id": "RV000168"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "AudioLover",
+        "content": "The 6-speaker system is surprisingly good. There is actual bass, which is rare for laptops.",
+        "review_id": "RV000171"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "Dave2D",
+        "content": "The new design with the gold trim is unique. It screams 'gamer' but in a classy way.",
+        "review_id": "RV000174"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "OverclockerZ",
+        "content": "MSI Center is bloated but useful. The MUX switch is essential for squeezing out extra FPS.",
+        "review_id": "RV000177"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "BigHands",
+        "content": "Touchpad is huge and centered nicely. Very smooth gliding surface.",
+        "review_id": "RV000180"
+      }
+    ]
+  },
+  {
+    "product_name": "iPad Pro M4",
+    "product_id": "VC2915",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "DigitalArtist",
+        "content": "The Pencil Pro with the squeeze gesture is a game changer for Procreate. Haptic feedback on a stylus is magic.",
+        "review_id": "RV000182"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "MovieBuff",
+        "content": "Watching HDR movies on this OLED screen is better than my TV. The blacks are truly black.",
+        "review_id": "RV000185"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "SpeedFreak",
+        "content": "M4 chip is ridiculously fast. Rendering 4K video in DaVinci Resolve is instant. No lag whatsoever.",
+        "review_id": "RV000188"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "OldUser",
+        "content": "Removed the ultra-wide camera? Why? I used to use that for scanning documents.",
+        "review_id": "RV000191"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "TechLover",
+        "content": "The thinnest Apple product ever. It's an engineering marvel. Holding it feels futuristic.",
+        "review_id": "RV000194"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "ReaderOne",
+        "content": "A bit heavy to hold for reading books for long periods, but the screen is easy on the eyes.",
+        "review_id": "RV000197"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "CodeLearner",
+        "content": "Great for learning Swift Playgrounds. The screen real estate on the 13-inch is perfect.",
+        "review_id": "RV000200"
+      }
+    ]
+  },
+  {
+    "product_name": "Samsung Galaxy Tab S9 Ultra",
+    "product_id": "GT3012",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "DigitalNomad",
+        "content": "DeX mode replaces my laptop for 90% of tasks. Multi-window support is far superior to the iPad.",
+        "review_id": "RV000202"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "TechGeek",
+        "content": "Finally, a water-resistant tablet! IP68 rating gives me peace of mind when reading by the pool.",
+        "review_id": "RV000205"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "GamerDad",
+        "content": "Snapdragon 8 Gen 2 is a beast. Emulation works perfectly, and native games run at max settings.",
+        "review_id": "RV000208"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "BudgetBuyer",
+        "content": "The price is steep. The keyboard cover should be included for this price, not sold separately for $350.",
+        "review_id": "RV000211"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "NoteTaker",
+        "content": "Samsung Notes is excellent. Converting handwriting to text works better than on any other device.",
+        "review_id": "RV000214"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "CoolCat",
+        "content": "Fast charging is good, but you need to buy a 45W brick separately. The box is very empty.",
+        "review_id": "RV000217"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "Visionary",
+        "content": "This is the future of computing. With the keyboard, I haven't touched my laptop in weeks.",
+        "review_id": "RV000220"
+      }
+    ]
+  },
+  {
+    "product_name": "Apple Watch Series 10",
+    "product_id": "RK3109",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "RunnerGuy",
+        "content": "Good upgrade. The sleep apnea detection is a welcome health feature. GPS accuracy is spot on.",
+        "review_id": "RV000222"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "HealthNut",
+        "content": "The depth gauge and water temperature sensor are cool additions for snorkeling, even if it's not an Ultra.",
+        "review_id": "RV000225"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "TitaniumLover",
+        "content": "Splurged on the Titanium model. It's so light and feels premium. The sapphire crystal is tough.",
+        "review_id": "RV000228"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "SpeakerPhone",
+        "content": "The ability to play music through the speakers is... interesting? Sound is tinny though.",
+        "review_id": "RV000231"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "Swimmer123",
+        "content": "Works great in the pool. Lap counting is accurate. The water lock feature is essential.",
+        "review_id": "RV000235"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "BandCollector",
+        "content": "Old bands still fit, which is good. But the charging puck is different for fast charging.",
+        "review_id": "RV000238"
+      }
+    ]
+  },
+  {
+    "product_name": "Xiaomi Smart Band 8",
+    "product_id": "CB3206",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "RunnerGirl",
+        "content": "The pebble mode clip for running shoes gives really detailed stride data. Very impressed.",
+        "review_id": "RV000242"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "BatteryLife",
+        "content": "I charge this once every two weeks. The battery life destroys the Apple Watch.",
+        "review_id": "RV000245"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "GamerBoy",
+        "content": "The little games on the watch face are a fun distraction. Pong on a wristband is crazy.",
+        "review_id": "RV000248"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "BrightScreen",
+        "content": "Auto-brightness is finally here! Screen is visible in direct sunlight and dims at night.",
+        "review_id": "RV000251"
+      },
+      {
+        "rating": 1,
+        "source": "BestBuy",
+        "reviewer_name": "Defective",
+        "content": "Stopped charging after 3 weeks. The magnetic pins are corroded. Returning it.",
+        "review_id": "RV000254"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "Swimmer",
+        "content": "Waterproof works well. Tracked my laps perfectly. Touchscreen is hard to use when wet though.",
+        "review_id": "RV000257"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "HappyCamper",
+        "content": "Fast charging keeps me going. 1 hour to full charge is great.",
+        "review_id": "RV000260"
+      }
+    ]
+  },
+  {
+    "product_name": "Sony WH-1000XM5",
+    "product_id": "NS3303",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "TravelerPro",
+        "content": "Great headphones, but I hate that they don't fold up like the XM4s. They take up too much space in my bag.",
+        "review_id": "RV000262"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "BassLover",
+        "content": "Deep, punchy bass without being muddy. The EQ in the app lets you tweak it to perfection.",
+        "review_id": "RV000265"
+      },
+      {
+        "rating": 2,
+        "source": "BestBuy",
+        "reviewer_name": "SweatyEars",
+        "content": "The leather pads get very hot and sweaty. Not suitable for the gym or warm climates.",
+        "review_id": "RV000268"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "MusicPro",
+        "content": "LDAC codec support makes a huge difference if you have high-res audio files. Detail retrieval is excellent.",
+        "review_id": "RV000271"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "Gary T.",
+        "content": "Touch controls are responsive, but I sometimes trigger them accidentally when adjusting the headphones.",
+        "review_id": "RV000274"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "AutoOff",
+        "content": "The sensor that pauses music when you take them off is very reliable. Saves battery too.",
+        "review_id": "RV000277"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "HappyUser",
+        "content": "Quick charge is insane. 3 minutes of charging gives me 3 hours of playback. Saved me many times.",
+        "review_id": "RV000280"
+      }
+    ]
+  },
+  {
+    "product_name": "Bose QuietComfort Ultra",
+    "product_id": "YJ3400",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "TechTrend",
+        "content": "Immersive Audio is cool for movies, makes it feel like a surround sound system. A bit gimmicky for music though.",
+        "review_id": "RV000282"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "BoseFan",
+        "content": "Classic Bose sound profile. Clear mids and highs. The build quality feels improved over the QC45.",
+        "review_id": "RV000285"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "WorkFromHome",
+        "content": "Microphone isolates voice well. My colleagues say I sound clear even with my dog barking in the background.",
+        "review_id": "RV000288"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "AppCritic",
+        "content": "The Bose Music app is slow to connect sometimes. Needs a software update.",
+        "review_id": "RV000291"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "FocusMode",
+        "content": "ActiveSense adjusts noise cancellation automatically when there is a loud noise. Very smart.",
+        "review_id": "RV000295"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "AudiophileLite",
+        "content": "Sound is good but a bit sculptured. Not for purists who want a flat response.",
+        "review_id": "RV000298"
+      }
+    ]
+  },
+  {
+    "product_name": "AirPods Pro 2",
+    "product_id": "JA3497",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "AudioFan",
+        "content": "Adaptive Audio is magic. It lowers the music volume when I start talking to someone automatically.",
+        "review_id": "RV000302"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "Techie",
+        "content": "Precision Finding for the case is a lifesaver. I lost it in my couch cushions and the speaker on the case helped me find it.",
+        "review_id": "RV000305"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "MusicLover",
+        "content": "Bass is much punchier than the original Pros. Soundstage feels wider. Very impressed with the audio quality.",
+        "review_id": "RV000308"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "CleanFreak",
+        "content": "The silicone tips get dirty with earwax very easily and are hard to clean. Memory foam tips are a must-buy upgrade.",
+        "review_id": "RV000311"
+      },
+      {
+        "rating": 1,
+        "source": "BestBuy",
+        "reviewer_name": "Unlucky",
+        "content": "One earbud stopped connecting after 3 months. Apple Support replaced it, but it was a hassle.",
+        "review_id": "RV000314"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "GiftBuyer",
+        "content": "Bought these as a gift. Best present ever. They use them every single day.",
+        "review_id": "RV000317"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "TechSavvy",
+        "content": "The H2 chip is powerful. Connection is rock solid, never had a dropout.",
+        "review_id": "RV000320"
+      }
+    ]
+  },
+  {
+    "product_name": "Marshall Emberton II",
+    "product_id": "UR3594",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "RockerDad",
+        "content": "Classic Marshall look. It looks great on my bookshelf. The sound is loud and gritty, perfect for rock music.",
+        "review_id": "RV000321"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "StackMode",
+        "content": "Stack mode works great. Connected two of them for a party and the sound was huge.",
+        "review_id": "RV000325"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "AppUser",
+        "content": "The app is simple, maybe too simple. Just EQ presets and updates. But the speaker sounds good out of the box.",
+        "review_id": "RV000328"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "GiftIdea",
+        "content": "Small size, big sound. Fits in my jacket pocket. The silicone texture feels nice and grippy.",
+        "review_id": "RV000331"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "StyleKing",
+        "content": "Best looking speaker on the market. It's not just a speaker, it's a decor piece.",
+        "review_id": "RV000334"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "ValueCritic",
+        "content": "A bit overpriced for the size. You are paying for the brand name and aesthetics.",
+        "review_id": "RV000337"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "BlackAndBrass",
+        "content": "The Black and Brass colorway is stunning. Very happy with my purchase.",
+        "review_id": "RV000340"
+      }
+    ]
+  },
+  {
+    "product_name": "GoPro Hero 12",
+    "product_id": "FI3691",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "VloggerPro",
+        "content": "Bluetooth audio support! Finally I can use my AirPods as a microphone. Huge upgrade for vlogging.",
+        "review_id": "RV000342"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "ContentCreator",
+        "content": "Vertical capture mode without rotating the camera is a time saver for TikTok and Reels.",
+        "review_id": "RV000345"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "DiverDan",
+        "content": "Waterproof without a case is convenient. Took it snorkeling and the footage is crystal clear.",
+        "review_id": "RV000348"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "SimpleUser",
+        "content": "The interface is simplified for beginners but Pro controls are there if you need them. Best of both worlds.",
+        "review_id": "RV000351"
+      },
+      {
+        "rating": 1,
+        "source": "BestBuy",
+        "reviewer_name": "SoftwareBug",
+        "content": "Quik app is terrible. Constant connection errors when trying to transfer footage to my phone.",
+        "review_id": "RV000354"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "Upgrader",
+        "content": "If you have the Hero 11, the difference isn't huge aside from the battery life. Maybe skip this one.",
+        "review_id": "RV000357"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "TravelVlog",
+        "content": "The speckled design looks cool. Easy to spot if you drop it in the grass.",
+        "review_id": "RV000360"
+      }
+    ]
+  },
+  {
+    "product_name": "DJI Mini 4 Pro",
+    "product_id": "QZ3788",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "Traveler",
+        "content": "Under 249g so I don't need to register it in most countries. Packs down so small, perfect for travel.",
+        "review_id": "RV000362"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "VerticalFan",
+        "content": "True Vertical Shooting is essential for social media. No quality loss from cropping. Love it.",
+        "review_id": "RV000365"
+      },
+      {
+        "rating": 2,
+        "source": "BestBuy",
+        "reviewer_name": "BatteryComplaint",
+        "content": "Flight time is okay, about 25 mins real world. To get the 45 mins you need the Plus battery which puts it over 250g.",
+        "review_id": "RV000368"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "WaypointUser",
+        "content": "Waypoint flight support! Finally I can plan cinematic routes beforehand. A huge pro feature.",
+        "review_id": "RV000371"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "UpgradeGuy",
+        "content": "Worth the upgrade from Mini 2. The sensors alone justify the price. It practically flies itself.",
+        "review_id": "RV000374"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "ContentKing",
+        "content": "QuickShots are fun for easy content. MasterShots does all the work for you.",
+        "review_id": "RV000377"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "HappyPilot",
+        "content": "The best sub-250g drone simply got better. Feature packed and reliable.",
+        "review_id": "RV000380"
+      }
+    ]
+  },
+  {
+    "product_name": "Canon EOS R6 Mark II",
+    "product_id": "BQ3885",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "HybridShooter",
+        "content": "Best hybrid camera for the price. 4K 60fps oversampled from 6K looks incredibly sharp. No overheating issues like the R6.",
+        "review_id": "RV000382"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "VideoGuy",
+        "content": "False color tools for video exposure are a lifesaver. No recording limit means I can film long interviews.",
+        "review_id": "RV000385"
+      },
+      {
+        "rating": 2,
+        "source": "BestBuy",
+        "reviewer_name": "LensCost",
+        "content": "Great camera but RF lenses are so expensive and there are no third-party options like Sigma or Tamron yet.",
+        "review_id": "RV000388"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "NatureLover",
+        "content": "Animal eye detection works on birds, cats, dogs, and even horses. Game changer for wildlife photography.",
+        "review_id": "RV000391"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "BatteryLife",
+        "content": "Battery life is surprisingly good for a mirrorless. I can get through a whole shoot on one battery.",
+        "review_id": "RV000394"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "Traveler",
+        "content": "Weather sealing is good. Used it in light rain without issues. Solid build quality.",
+        "review_id": "RV000397"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "HappyUser",
+        "content": "A true jack-of-all-trades camera. Does everything well. Highly recommended.",
+        "review_id": "RV000400"
+      }
+    ]
+  },
+  {
+    "product_name": "Sony A7 IV",
+    "product_id": "MH3982",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "Videographer",
+        "content": "Focus breathing compensation is a game changer if you use Sony lenses. 4K 60fps is cropped, which is a bummer, but manageable.",
+        "review_id": "RV000402"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "VloggerLife",
+        "content": "The flip-out screen makes this so much better than the A7 III for self-recording. Menu system is finally touch-responsive.",
+        "review_id": "RV000405"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "Streamer",
+        "content": "USB streaming mode makes it the best webcam ever. Plug and play, no capture card needed.",
+        "review_id": "RV000408"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "Ergonomics",
+        "content": "The grip is deeper but still feels small for large hands. My pinky hangs off. Prefer the Canon feel.",
+        "review_id": "RV000411"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "LensLover",
+        "content": "E-mount has the best lens selection. Paired with the 24-70 GM II, this camera is unstoppable.",
+        "review_id": "RV000415"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "ScreenQuality",
+        "content": "The rear LCD resolution is a bit low compared to competitors. Hard to check critical focus manually.",
+        "review_id": "RV000418"
+      }
+    ]
+  },
+  {
+    "product_name": "Logitech MX Master 3S",
+    "product_id": "XY4079",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "ExcelWizard",
+        "content": "The side scroll wheel is a life saver for large spreadsheets. I can't imagine working without it now.",
+        "review_id": "RV000422"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "MultiTasker",
+        "content": "Logitech Flow is magic. Moving the cursor between my Mac and PC and copying files seamlessly is incredible.",
+        "review_id": "RV000425"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "EditorTom",
+        "content": "Map the buttons for video editing shortcuts (cut, delete, ripple). Speeds up my workflow by 50%.",
+        "review_id": "RV000428"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "WhiteMouse",
+        "content": "Bought the white version. It started yellowing/staining after 3 months of use. Get the black one.",
+        "review_id": "RV000431"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "Designer",
+        "content": "Precision mode is great for pixel-perfect adjustments in Photoshop. Highly recommended.",
+        "review_id": "RV000435"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "LinuxUser",
+        "content": "No official software support for Linux. You have to use third-party tools like Solaar to configure it.",
+        "review_id": "RV000438"
+      }
+    ]
+  },
+  {
+    "product_name": "Razer DeathAdder V3 Pro",
+    "product_id": "IP4176",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "MouseEnthusiast",
+        "content": "The Focus Pro 30K sensor is flawless. Tracks perfectly on any surface, even glass. No spin-outs.",
+        "review_id": "RV000442"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "BigHands",
+        "content": "Finally a lightweight mouse for large hands. Fits my palm grip perfectly. Very comfortable.",
+        "review_id": "RV000445"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "WirelessFan",
+        "content": "Battery life is solid, lasts me about a week of heavy gaming. Charging cable is flexible too.",
+        "review_id": "RV000448"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "PriceWatch",
+        "content": "$150 is a lot for a piece of plastic with no dock and no RGB. You are paying for the performance.",
+        "review_id": "RV000451"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "SimpleDesign",
+        "content": "Love the minimal branding. No rubber sides to wear down over time. Cleaner look.",
+        "review_id": "RV000455"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "ClickSound",
+        "content": "Clicks are very loud. My roommates complain when I'm spamming clicks at night.",
+        "review_id": "RV000458"
+      }
+    ]
+  },
+  {
+    "product_name": "SteelSeries Apex Pro TKL",
+    "product_id": "TG4273",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "KeyboardNerd",
+        "content": "OmniPoint switches are incredible. Being able to adjust actuation from 0.1mm to 4.0mm is innovative.",
+        "review_id": "RV000462"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "EsportsFan",
+        "content": "Fastest keyboard I've ever used. The response time is instant. TKL form factor gives me more mouse space.",
+        "review_id": "RV000465"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "RGBMaster",
+        "content": "Lighting is bright and vibrant. Per-key customization is easy to use. Looks amazing in the dark.",
+        "review_id": "RV000468"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "WirelessWant",
+        "content": "The cable is thick and non-detachable (on the older model). Make sure you get the 2023 version for wireless.",
+        "review_id": "RV000471"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "ProGamer",
+        "content": "If you take gaming seriously, you need Hall Effect switches. This is the gold standard.",
+        "review_id": "RV000475"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "Pricey",
+        "content": "Very expensive compared to custom mechanical keyboards. You are paying for the speed tech.",
+        "review_id": "RV000478"
+      }
+    ]
+  },
+  {
+    "product_name": "Keychron K6",
+    "product_id": "EX4370",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "MacUser",
+        "content": "Comes with Mac keycaps installed! The toggle switch on the side for Mac/Windows layout is super handy.",
+        "review_id": "RV000482"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "WirelessUser",
+        "content": "Bluetooth connects to 3 devices. I switch between my iPad, laptop, and phone instantly.",
+        "review_id": "RV000485"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "ValueKing",
+        "content": "For the price, the build quality is amazing. Aluminum bezel option gives it a nice weight.",
+        "review_id": "RV000488"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "KeycapCritic",
+        "content": "The stock ABS keycaps feel cheap and thin. Plan on buying a PBT keycap set immediately.",
+        "review_id": "RV000491"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "SwitchTester",
+        "content": "Hot-swap works perfectly. I put in Panda switches and it was easy peasy.",
+        "review_id": "RV000495"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "LightUser",
+        "content": "The charging light is annoying. It's always red when charging and you can't turn it off.",
+        "review_id": "RV000498"
+      }
+    ]
+  },
+  {
+    "product_name": "Razer BlackShark V2 Pro",
+    "product_id": "PO4467",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "GamerGirl",
+        "content": "Super comfortable. The memory foam ear cushions seal out noise well, even without active noise cancellation.",
+        "review_id": "RV000502"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "BatteryLife",
+        "content": "70 hours of battery life is no joke. I only charge it once a week even with heavy gaming.",
+        "review_id": "RV000505"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "WirelessFan",
+        "content": "HyperSpeed wireless is flawless. Zero latency. Feels just like a wired headset.",
+        "review_id": "RV000508"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "ChargerHater",
+        "content": "Finally USB-C charging! But the cable included is super short. You'll need a longer one.",
+        "review_id": "RV000511"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "WhiteSetup",
+        "content": "The white edition looks so clean. It doesn't stain easily either.",
+        "review_id": "RV000515"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "SoftwareBug",
+        "content": "Razer Synapse is annoying. It sometimes forgets my EQ settings and I have to restart.",
+        "review_id": "RV000518"
+      }
+    ]
+  },
+  {
+    "product_name": "Elgato Stream Deck MK.2",
+    "product_id": "AF4564",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "Productivity",
+        "content": "Not just for gamers! I use it for Photoshop shortcuts and Zoom mute toggles. Massive time saver.",
+        "review_id": "RV000522"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "MacroMaster",
+        "content": "Multi-actions are powerful. One button opens all my work apps and positions the windows perfectly.",
+        "review_id": "RV000525"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "Customizer",
+        "content": "Love that the faceplate is interchangeable. I bought a custom skin to match my setup.",
+        "review_id": "RV000528"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "CableManage",
+        "content": "The USB-C cable is detachable now which is good, but the port location makes cable routing tricky.",
+        "review_id": "RV000531"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "Teacher",
+        "content": "Using it for online classes. Soundboard buttons keep the students engaged. Very fun tool.",
+        "review_id": "RV000535"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "SizeCritic",
+        "content": "15 keys fill up fast. I wish I bought the XL version instead.",
+        "review_id": "RV000538"
+      }
+    ]
+  },
+  {
+    "product_name": "Samsung T7 Shield SSD",
+    "product_id": "LW4661",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "OutdoorPhotog",
+        "content": "The rubberized coating is great. Dropped it on rocks during a shoot and it survived with zero damage.",
+        "review_id": "RV000542"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "MacUser",
+        "content": "Works perfectly with my MacBook Pro. Time Machine backups are lightning fast.",
+        "review_id": "RV000545"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "Traveler",
+        "content": "IP65 water resistance gives me peace of mind when traveling in humid environments.",
+        "review_id": "RV000548"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "HeatWatcher",
+        "content": "Gets warm during large file transfers. Not too hot to touch, but noticeable.",
+        "review_id": "RV000551"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "ProUser",
+        "content": "Supports high res recording from iPhone 15 Pro. Essential for mobile filmmakers.",
+        "review_id": "RV000555"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "PricePoint",
+        "content": "A bit expensive compared to SanDisk Extreme, but feels more durable.",
+        "review_id": "RV000558"
+      }
+    ]
+  },
+  {
+    "product_name": "WD Black SN850X",
+    "product_id": "WN4758",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "PCBuilder",
+        "content": "7300 MB/s read speed! Windows boots in 5 seconds. This is the fastest drive I've ever owned.",
+        "review_id": "RV000562"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "TechEnthusiast",
+        "content": "Top tier Gen 4 performance. Blows the Samsung 980 Pro out of the water in benchmarks.",
+        "review_id": "RV000565"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "SpeedDemon",
+        "content": "DirectStorage ready. Waiting for more games to support it, but future proofing is good.",
+        "review_id": "RV000568"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "RGBLover",
+        "content": "The RGB on the heatsink version is nice but requires WD software running to sync. Bloatware.",
+        "review_id": "RV000571"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "LoadTimeKiller",
+        "content": "Skyrim loading screens are gone. I can't even read the tips anymore.",
+        "review_id": "RV000575"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "Gen3User",
+        "content": "Overkill if you only have a Gen 3 slot. Save your money unless you plan to upgrade your mobo soon.",
+        "review_id": "RV000578"
+      }
+    ]
+  },
+  {
+    "product_name": "Seagate One Touch HDD",
+    "product_id": "HE4855",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "DataHoarder",
+        "content": "Great price per TB. It's slow compared to SSDs, but for cold storage of photos/videos, it's perfect.",
+        "review_id": "RV000582"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "Student",
+        "content": "Small and lightweight. Fits in my pocket. Great for carrying movies and docs.",
+        "review_id": "RV000585"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "ColorFan",
+        "content": "The red aluminum finish looks premium. Doesn't feel like cheap plastic.",
+        "review_id": "RV000588"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "CableCritic",
+        "content": "Still uses Micro-B connector instead of USB-C. Feels outdated in 2024.",
+        "review_id": "RV000591"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "HappyCustomer",
+        "content": "Recovery services included for 2 years! This sets Seagate apart from WD.",
+        "review_id": "RV000595"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "NoiseLevel",
+        "content": "You can hear the disk spinning and seeking. Not silent like an SSD.",
+        "review_id": "RV000598"
+      }
+    ]
+  },
+  {
+    "product_name": "Anker PowerCore 20,000mAh",
+    "product_id": "SV4952",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "StudentLife",
+        "content": "It's heavy, like a brick in your backpack. But the reliability is worth the weight. Never worry about dead devices.",
+        "review_id": "RV000602"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "GamerGuy",
+        "content": "Charges my Steam Deck while playing! Keeps me gaming on long flights. High output is legit.",
+        "review_id": "RV000605"
+      },
+      {
+        "rating": 2,
+        "source": "BestBuy",
+        "reviewer_name": "PortIssue",
+        "content": "USB-C port became loose after 6 months. Now I have to wiggle the cable to get it to work.",
+        "review_id": "RV000608"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "BusinessPro",
+        "content": "Can trickle charge my AirPods. Many power banks turn off with low draw devices, this one has a mode for it.",
+        "review_id": "RV000611"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "Commuter",
+        "content": "A bit bulky for a pocket, strictly a bag item. But it saves my life on days I forget to charge my phone.",
+        "review_id": "RV000614"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "TechSavvy",
+        "content": "PowerIQ technology works well. Detects my device and delivers the max speed safe for it.",
+        "review_id": "RV000617"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "GiftGiver",
+        "content": "Great gift for teens who are always on their phones. Sturdy and simple.",
+        "review_id": "RV000620"
+      }
+    ]
+  },
+  {
+    "product_name": "Baseus GaN 65W Charger",
+    "product_id": "DM5049",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "Traveler",
+        "content": "Love the foldable prongs. Fits easily in my tech pouch without scratching other things.",
+        "review_id": "RV000622"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "MultiDevice",
+        "content": "3 ports (2C 1A) covers all my needs. I can charge my watch, phone, and tablet from one outlet.",
+        "review_id": "RV000625"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "OfficeWorker",
+        "content": "Great for the office. One charger for everything on my desk. Clean setup.",
+        "review_id": "RV000628"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "SteamDeckUser",
+        "content": "Perfect for Steam Deck. Charges at full speed while playing.",
+        "review_id": "RV000631"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "ReviewerZ",
+        "content": "Compact and powerful. I bought one for every room in the house.",
+        "review_id": "RV000634"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "HeavyWeight",
+        "content": "It is dense and heavy for its size. Can be tricky on vertical power strips.",
+        "review_id": "RV000637"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "TechPro",
+        "content": "Best bang for your buck GaN charger. Highly recommended.",
+        "review_id": "RV000640"
+      }
+    ]
+  },
+  {
+    "product_name": "Ugreen 100W USB-C Hub",
+    "product_id": "OD5146",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "Connectivity",
+        "content": "Ethernet port is gigabit speed and reliable. WiFi drops out in my office so this saved me.",
+        "review_id": "RV000642"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "Photographer",
+        "content": "SD card reader is fast (UHS-I). Transfers photos from my camera quickly.",
+        "review_id": "RV000645"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "ValuePick",
+        "content": "Cheaper than Anker and works just as well. Build quality feels premium with the braided cable.",
+        "review_id": "RV000648"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "Streamer",
+        "content": "No lag on the USB ports. Webcams and mics work fine.",
+        "review_id": "RV000651"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "HappyCamper",
+        "content": "Solid build. Doesn't feel like cheap plastic. Matches the Space Grey of my Mac.",
+        "review_id": "RV000654"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "PortSpacing",
+        "content": "USB ports are too close together. Fat thumb drives block the adjacent ports.",
+        "review_id": "RV000657"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "SetupClean",
+        "content": "One cable to rule them all. Makes unplugging my laptop to go to a meeting effortless.",
+        "review_id": "RV000660"
+      }
+    ]
+  },
+  {
+    "product_name": "TP-Link Archer AX72",
+    "product_id": "ZU5243",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "HomeOwner",
+        "content": "Coverage is excellent. The 6 antennas cover my whole 2500 sq ft house without dead spots.",
+        "review_id": "RV000662"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "GamerPro",
+        "content": "Low latency for gaming. OFDMA technology really handles multiple devices well. No lag when family streams Netflix.",
+        "review_id": "RV000665"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "SmartHome",
+        "content": "Handles my 50+ smart home devices without sweating. Stability is rock solid.",
+        "review_id": "RV000668"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "PaidFeatures",
+        "content": "Some security features (HomeShield) require a paid subscription. Annoying trend in routers.",
+        "review_id": "RV000671"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "HappyBuyer",
+        "content": "Reboot schedule feature is handy. Keeps the router fresh automatically.",
+        "review_id": "RV000675"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "GlossyFinish",
+        "content": "The top is a fingerprint magnet and dust collector. Needs cleaning often.",
+        "review_id": "RV000678"
+      }
+    ]
+  },
+  {
+    "product_name": "Google Nest WiFi Pro",
+    "product_id": "KL5340",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "DesignLover",
+        "content": "It looks beautiful. Like a glossy ceramic stone. You don't have to hide it in a closet.",
+        "review_id": "RV000682"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "MeshPro",
+        "content": "Coverage is amazing. 3-pack covered my 3-story home perfectly. Handover between points is unnoticeable.",
+        "review_id": "RV000685"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "FamilyMan",
+        "content": "Family WiFi controls are great. Can block adult sites on kids' devices easily.",
+        "review_id": "RV000688"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "Gamer",
+        "content": "Latency is okay, but dedicated gaming routers are better. Good for casual use, not competitive gaming.",
+        "review_id": "RV000691"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "AppleUser",
+        "content": "Surprisingly works well with Apple devices. iPhone 15 Pro connects to 6GHz band instantly.",
+        "review_id": "RV000695"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "Pricey",
+        "content": "Expensive for a 3-pack. Wait for a sale.",
+        "review_id": "RV000698"
+      }
+    ]
+  },
+  {
+    "product_name": "Xiaomi Smart Camera C400",
+    "product_id": "VC5437",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "TechDad",
+        "content": "AI human detection works well. It filters out my cat jumping around so I don't get false alarms.",
+        "review_id": "RV000702"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "EasySetup",
+        "content": "Connected to Mi Home app in seconds. Integration with Google Assistant is flawless. 'Hey Google, show me the living room'.",
+        "review_id": "RV000705"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "ValuePick",
+        "content": "For the price, the image quality is unbeatable. Beats cameras that cost twice as much.",
+        "review_id": "RV000708"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "AudioCritic",
+        "content": "Speaker volume could be louder. It's hard to hear if there is background noise.",
+        "review_id": "RV000711"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "HappyUser",
+        "content": "Full color low-light mode is impressive. As long as there is a little light, it stays in color.",
+        "review_id": "RV000715"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "Laggy",
+        "content": "There is a 2-second delay in the live feed. Not great for real-time communication.",
+        "review_id": "RV000718"
+      }
+    ]
+  },
+  {
+    "product_name": "Ezviz C6N 1080P",
+    "product_id": "GT5534",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "SecurityBasic",
+        "content": "Video quality is decent for 1080p. Good enough to recognize faces. Sleep mode lens cover is a nice privacy touch.",
+        "review_id": "RV000722"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "EasyInstall",
+        "content": "Comes with a mounting base. I screwed it into the ceiling upside down and the image flips automatically.",
+        "review_id": "RV000725"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "SeniorUser",
+        "content": "Simple and effective. I can check my house from Florida while on vacation.",
+        "review_id": "RV000728"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "MotionBlur",
+        "content": "Fast moving objects get blurry. Not great for capturing details of running kids.",
+        "review_id": "RV000731"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "TrackingPro",
+        "content": "The motor is quiet. You don't hear it whirring when it looks around.",
+        "review_id": "RV000735"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "Design",
+        "content": "Looks like a little robot eye. Kind of cute but stands out in a traditional room.",
+        "review_id": "RV000738"
+      }
+    ]
+  },
+  {
+    "product_name": "Philips Smart LED Bulb",
+    "product_id": "RK5631",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "SmartHome",
+        "content": "Works great with Alexa. Dimming is smooth, no flickering at low levels.",
+        "review_id": "RV000742"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "GamerSetup",
+        "content": "Hue Sync with my PC is insane. The lights react to my games in real time. Immersive.",
+        "review_id": "RV000745"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "MorningPerson",
+        "content": "I use the wake-up routine. It gradually brightens like a sunrise. Makes waking up so much easier.",
+        "review_id": "RV000748"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "BrightIssue",
+        "content": "Colors are great but the whites aren't as bright as standard LED bulbs for reading.",
+        "review_id": "RV000751"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "AutomationKing",
+        "content": "The geofencing feature turns the lights on when I pull into the driveway. Welcome home!",
+        "review_id": "RV000755"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "BridgeRequired",
+        "content": "To get the full features you really need the expensive Bridge. The bulb alone is limited.",
+        "review_id": "RV000758"
+      }
+    ]
+  },
+  {
+    "product_name": "Xiaomi Mi Air Purifier 4",
+    "product_id": "CB5728",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "PetHome",
+        "content": "Eliminates dog smell effectively. The air feels crisp and clean when I walk in the door.",
+        "review_id": "RV000762"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "SilentNight",
+        "content": "Sleep mode is virtually silent. I keep it right next to my bed and don't hear a thing.",
+        "review_id": "RV000765"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "SmokerNeighbor",
+        "content": "My neighbor smokes and it leaks into my apartment. This thing clears the smell in 10 minutes.",
+        "review_id": "RV000768"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "SizeCritic",
+        "content": "It's quite tall and large. Make sure you have floor space for it.",
+        "review_id": "RV000771"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "CookingFan",
+        "content": "I burned toast and the ring turned red immediately. Cleared the smoke fast.",
+        "review_id": "RV000775"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "SensorClean",
+        "content": "You have to clean the laser sensor on the back periodically or it gives false readings.",
+        "review_id": "RV000778"
+      }
+    ]
+  },
+  {
+    "product_name": "Dyson V15 Detect",
+    "product_id": "NS5825",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "PetOwner",
+        "content": "The anti-tangle hair screw tool is magic. Removes dog hair from the sofa instantly without getting stuck.",
+        "review_id": "RV000782"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "AllergyMom",
+        "content": "The filtration is top tier. No dusty smell when vacuuming. Great for asthma sufferers.",
+        "review_id": "RV000785"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "BatteryWatcher",
+        "content": "Battery lasts about 45 mins on Auto. Boost mode kills it in 10 mins. Buy a spare battery if you have a big house.",
+        "review_id": "RV000788"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "DysonFan",
+        "content": "Upgraded from a V8. The suction power increase is massive. Worth the upgrade.",
+        "review_id": "RV000791"
+      },
+      {
+        "rating": 1,
+        "source": "BestBuy",
+        "reviewer_name": "BrokenPart",
+        "content": "The clip on the dust bin broke after 2 months. Plastic feels brittle for the price.",
+        "review_id": "RV000794"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "ReviewerX",
+        "content": "Maintenance is easy. The filter is washable. Alerts tell you when airways are blocked.",
+        "review_id": "RV000797"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "GiftBuyer",
+        "content": "Bought for my wife. She actually enjoys vacuuming now. Expensive but effective.",
+        "review_id": "RV000800"
+      }
+    ]
+  },
+  {
+    "product_name": "Roborock S8 Pro Ultra",
+    "product_id": "YJ5922",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "TechHome",
+        "content": "Obstacle avoidance is superb. It sees socks and cables and goes around them. Mapping is incredibly fast.",
+        "review_id": "RV000802"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "CleanFreak",
+        "content": "The mopping feature actually scrubs the floor with vibration. Removes dried coffee stains easily.",
+        "review_id": "RV000805"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "BusyMom",
+        "content": "Worth every penny. It runs while I'm at work and I come home to clean floors every day.",
+        "review_id": "RV000808"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "NoiseLevel",
+        "content": "The vacuum is quiet, but the emptying process sounds like a jet engine for 10 seconds.",
+        "review_id": "RV000811"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "Upgrade",
+        "content": "Upgraded from a Roomba. Navigation is lightyears ahead. It doesn't bang into furniture.",
+        "review_id": "RV000815"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "Consumables",
+        "content": "You have to buy special cleaning solution and replacement bags. Ongoing costs add up.",
+        "review_id": "RV000818"
+      }
+    ]
+  },
+  {
+    "product_name": "Instant Pot Duo 7-in-1",
+    "product_id": "JA6019",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "MealPrepper",
+        "content": "Great for batch cooking rice and beans. The stainless steel pot is durable and easy to clean.",
+        "review_id": "RV000822"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "YogurtMaker",
+        "content": "The yogurt setting is foolproof. I save so much money making my own greek yogurt.",
+        "review_id": "RV000825"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "GiftGiver",
+        "content": "Bought this for my parents. They were intimidated at first but now they love it for stews.",
+        "review_id": "RV000828"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "SizeRegret",
+        "content": "The 6QT is a bit small for a family of 5. Should have bought the 8QT model.",
+        "review_id": "RV000831"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "ReviewerX",
+        "content": "Built like a tank. I've had mine for 4 years and it still works like new.",
+        "review_id": "RV000835"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "CordLength",
+        "content": "Power cord is very short. You have to use it right next to an outlet.",
+        "review_id": "RV000838"
+      }
+    ]
+  },
+  {
+    "product_name": "Sharp Healsio Air Fryer",
+    "product_id": "UR6116",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "ChefMike",
+        "content": "It's more of a steam oven than just an air fryer. Great for roasting veggies and chicken.",
+        "review_id": "RV000842"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "ReheatKing",
+        "content": "Reheating pizza makes it taste like fresh. The steam restores the crust texture perfectly.",
+        "review_id": "RV000845"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "ReviewerZ",
+        "content": "Toast comes out perfect. Crunchy outside, fluffy inside. It replaced my toaster oven.",
+        "review_id": "RV000848"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "CleaningPain",
+        "content": "You have to wipe out the condensation after every use. A bit more maintenance than a standard basket fryer.",
+        "review_id": "RV000851"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "QualityFood",
+        "content": "The food doesn't taste dry like other air fryers. It really locks in moisture.",
+        "review_id": "RV000855"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "Pricey",
+        "content": "Very expensive compared to competitors. You are paying for the Sharp water oven tech.",
+        "review_id": "RV000858"
+      }
+    ]
+  },
+  {
+    "product_name": "Xiaomi Mijia Smart Kettle Pro",
+    "product_id": "FI6213",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "AppUser",
+        "content": "Control from the Mi Home app works great. I can set it to 'Keep Warm' from my bed.",
+        "review_id": "RV000862"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "FastBoil",
+        "content": "Boils water very quickly. 1.5L takes about 5 minutes. Quiet operation too.",
+        "review_id": "RV000865"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "CoffeeFan",
+        "content": "Precise temperature control is perfect for my pour-over coffee routine.",
+        "review_id": "RV000868"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "Capacity",
+        "content": "1.5L is a bit small for a large family. Wish they made a 2L version.",
+        "review_id": "RV000871"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "ValuePick",
+        "content": "For the price, you can't find a smarter kettle. Xiaomi builds good stuff.",
+        "review_id": "RV000875"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "WhiteClean",
+        "content": "The matte white finish stains easily with coffee splashes. Needs wiping often.",
+        "review_id": "RV000878"
+      }
+    ]
+  },
+  {
+    "product_name": "Panasonic Nanoe Hair Dryer",
+    "product_id": "QZ6310",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "SalonQuality",
+        "content": "Dries my hair fast without extreme heat. It feels like a salon blowout every time.",
+        "review_id": "RV000882"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "ShineLover",
+        "content": "Leaves my hair shiny and hydrated. I don't need to use as much oil or serum.",
+        "review_id": "RV000885"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "GiftBuyer",
+        "content": "Bought for my wife. She says it's the best hair dryer she's ever owned. Happy wife, happy life.",
+        "review_id": "RV000888"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "ButtonPlacement",
+        "content": "The sliding switch is stiff and hard to move with wet hands.",
+        "review_id": "RV000891"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "ScalpCare",
+        "content": "The scalp mode is gentle and feels nice. Good for sensitive skin.",
+        "review_id": "RV000895"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "Noisy",
+        "content": "It's quieter than cheap dryers but still pretty loud on high setting.",
+        "review_id": "RV000898"
+      }
+    ]
+  },
+  {
+    "product_name": "Kindle Paperwhite 11th Gen",
+    "product_id": "BQ6407",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "TechUpgrade",
+        "content": "USB-C charging finally! I can use my phone charger. The page turns are snappy and fast.",
+        "review_id": "RV000902"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "BeachReader",
+        "content": "Waterproof! Read in the pool and got it wet, no issues at all. Screen is clear in direct sunlight.",
+        "review_id": "RV000905"
+      },
+      {
+        "rating": 2,
+        "source": "BestBuy",
+        "reviewer_name": "AdsHater",
+        "content": "Bought the ad-supported version by mistake. Hate seeing romance novel ads on my lockscreen.",
+        "review_id": "RV000908"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "GiftIdea",
+        "content": "Best gift for readers. Kindle Unlimited subscription makes it even better.",
+        "review_id": "RV000911"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "AudiobookFan",
+        "content": "Bluetooth works well for Audible. I switch between reading and listening seamlessly.",
+        "review_id": "RV000914"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "Speedy",
+        "content": "20% faster page turns noticeable compared to my old 2018 Paperwhite.",
+        "review_id": "RV000918"
+      }
+    ]
+  },
+  {
+    "product_name": "Nintendo Switch OLED",
+    "product_id": "MH6504",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "HandheldGamer",
+        "content": "The new kickstand covers the whole back and is actually sturdy. Huge improvement over the original flimsy stick.",
+        "review_id": "RV000922"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "MarioBro",
+        "content": "The white Joy-Cons look very sleek. The dock now has an ethernet port which helps with download speeds.",
+        "review_id": "RV000925"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "IndieLover",
+        "content": "Hollow Knight and Hades look amazing on the OLED panel. Best way to play indie games.",
+        "review_id": "RV000928"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "Ergonomics",
+        "content": "Handheld mode is heavy and uncomfortable for long sessions. You need a grip case.",
+        "review_id": "RV000931"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "AudioFan",
+        "content": "Speakers are improved. Sound is clearer and louder than the old model.",
+        "review_id": "RV000934"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "LocalMultiplayer",
+        "content": "Tabletop mode is actually usable now thanks to the stand. Great for rooftop parties.",
+        "review_id": "RV000937"
+      },
+      {
+        "rating": 4,
+        "source": "BestBuy",
+        "reviewer_name": "Collector",
+        "content": "The Zelda edition design is beautiful. A nice collector's item.",
+        "review_id": "RV000940"
+      }
+    ]
+  },
+  {
+    "product_name": "PlayStation 5 Slim",
+    "product_id": "XY6601",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "DualSenseFan",
+        "content": "The controller haptics are next level. You can feel the rain in games. Immersion is 10/10.",
+        "review_id": "RV000942"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "4KGamer",
+        "content": "Graphics are stunning. Ratchet & Clank is like playing a Pixar movie. 60fps mode is smooth.",
+        "review_id": "RV000945"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "Upgrader",
+        "content": "Upgraded from PS4 Pro. The speed difference is insane. No more loading screens.",
+        "review_id": "RV000948"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "PortSwitch",
+        "content": "Front USB-C ports are nice, but I miss the USB-A port on the front for my old headset.",
+        "review_id": "RV000951"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "SSDExpand",
+        "content": "Adding an M.2 SSD was super easy. Now I have 4TB of space for all my games.",
+        "review_id": "RV000955"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "DiscDrive",
+        "content": "The attachable disc drive requires an internet connection to pair during setup. Weird DRM.",
+        "review_id": "RV000958"
+      }
+    ]
+  },
+  {
+    "product_name": "Xbox Series X",
+    "product_id": "IP6698",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "PowerUser",
+        "content": "The most powerful console. Native 4K looks crisp. Quick Resume is magic - jump between games in seconds.",
+        "review_id": "RV000962"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "BackCompat",
+        "content": "Plays my old Xbox 360 and Xbox One games, and enhances them! FPS Boost makes old games feel new.",
+        "review_id": "RV000965"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "HaloFan",
+        "content": "Halo Infinite runs at 120fps. Competitive multiplayer feels incredibly smooth.",
+        "review_id": "RV000968"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "DesignCritic",
+        "content": "It's a dust magnet. The big holes on top collect dust easily when turned off.",
+        "review_id": "RV000971"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "FPSChaser",
+        "content": "Performance is stable. Variable Refresh Rate (VRR) makes gameplay tear-free on my TV.",
+        "review_id": "RV000975"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "ControllerBat",
+        "content": "Still no rechargeable battery inside the controller? It's 2024 Microsoft.",
+        "review_id": "RV000978"
+      }
+    ]
+  },
+  {
+    "product_name": "Meta Quest 3",
+    "product_id": "TG6795",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "MixedReality",
+        "content": "Mixed Reality games are mind blowing. Watching aliens break through my living room wall is insane.",
+        "review_id": "RV000982"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "PCVRUser",
+        "content": "Wireless PCVR with Virtual Desktop is flawless. Playing Half-Life Alyx without wires is peak gaming.",
+        "review_id": "RV000985"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "ControllerFan",
+        "content": "Touch Plus controllers feel great. No tracking ring means they don't bump into each other.",
+        "review_id": "RV000988"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "PriceJump",
+        "content": "$500 is a steep jump from the $300 Quest 2. Not sure if it's worth it for casual users.",
+        "review_id": "RV000991"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "HappyUser",
+        "content": "Hand tracking is much improved. Navigating menus with just hands feels like Minority Report.",
+        "review_id": "RV000995"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "PassthroughGrain",
+        "content": "Passthrough is color but still grainy in low light. Don't expect it to look like real life 100%.",
+        "review_id": "RV000998"
+      }
+    ]
+  },
+  {
+    "product_name": "Apple Vision Pro",
+    "product_id": "EX6892",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "ProductivityGuru",
+        "content": "Mac Virtual Display is incredible. I have a massive 4K screen floating above my desk. Perfect for work.",
+        "review_id": "RV001002"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "AppleFan",
+        "content": "The ecosystem integration is seamless. Copy on Mac, paste in Vision Pro. Photos look like you are reliving the memory.",
+        "review_id": "RV001005"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "Developer",
+        "content": "Developing spatial apps for this is the future. The hand gestures are so intuitive.",
+        "review_id": "RV001008"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "BatteryWire",
+        "content": "The external battery pack is annoying. The cable gets in the way when moving around.",
+        "review_id": "RV001011"
+      },
+      {
+        "rating": 5,
+        "source": "BestBuy",
+        "reviewer_name": "AudioPro",
+        "content": "Spatial Audio pods are impressive. You can hear sounds anchored to virtual windows in the room.",
+        "review_id": "RV001015"
+      },
+      {
+        "rating": 3,
+        "source": "BestBuy",
+        "reviewer_name": "Isolation",
+        "content": "It's a lonely experience. You can't easily share what you are seeing with others in the room.",
+        "review_id": "RV001018"
+      }
+    ]
+  }
+]

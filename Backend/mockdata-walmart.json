@@ -1,0 +1,2429 @@
+[
+  {
+    "product_name": "iPhone 15 Pro Max",
+    "product_id": "AF2042",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "Emily R.",
+        "content": "Best iPhone yet. The USB-C port finally makes my life easier since I can use my iPad charger. Highly recommend!",
+        "review_id": "RV000003"
+      },
+      {
+        "rating": 2,
+        "source": "Walmart",
+        "reviewer_name": "OldSchoolUser",
+        "content": "Too expensive and not much different from the previous model. I miss the mute switch, the button is confusing.",
+        "review_id": "RV000006"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Jason V.",
+        "content": "Solid upgrade. The bezels are noticeably thinner. Wish the cable in the box was longer though.",
+        "review_id": "RV000011"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Gary N.",
+        "content": "Sturdy build. Dropped it once (with a case) and it's fine. The screen brightness is incredible in direct sunlight.",
+        "review_id": "RV000015"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Nancy D.",
+        "content": "Nice phone, but the camera bump is huge. You definitely need a case to make it lay flat on a table.",
+        "review_id": "RV000019"
+      }
+    ]
+  },
+  {
+    "product_name": "Samsung Galaxy S24 Ultra",
+    "product_id": "LW2139",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Karen S.",
+        "content": "A bit heavy and sharp corners dig into my palm, but the camera zoom is unmatched. Takes pictures of the moon clearly.",
+        "review_id": "RV000023"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "Lisa M.",
+        "content": "Seven years of software updates promised? That seals the deal for me. Excellent build quality with the titanium frame.",
+        "review_id": "RV000026"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Tina Fey",
+        "content": "Got it for a great price on rollback. Big screen is great for watching Netflix on the bus.",
+        "review_id": "RV000030"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "Bruce W.",
+        "content": "The grey titanium looks very professional. Call quality is crystal clear. Highly recommended for business users.",
+        "review_id": "RV000033"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Wanda M.",
+        "content": "Charges very fast with a 45W charger. Wish the charger was included in the box though.",
+        "review_id": "RV000038"
+      }
+    ]
+  },
+  {
+    "product_name": "Xiaomi 14 Ultra",
+    "product_id": "WN2236",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "AverageJoe",
+        "content": "Importing this was worth it. The OS is smooth, but there is some bloatware I had to uninstall.",
+        "review_id": "RV000043"
+      },
+      {
+        "rating": 2,
+        "source": "Walmart",
+        "reviewer_name": "USUser",
+        "content": "Hard to find accessories for this in local stores. Network bands work fine but check your carrier first.",
+        "review_id": "RV000047"
+      },
+      {
+        "rating": 3,
+        "source": "Walmart",
+        "reviewer_name": "SimpSon",
+        "content": "Great hardware, software still feels a bit cartoonish compared to stock Android.",
+        "review_id": "RV000051"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "Barry Allen",
+        "content": "Snappy performance. Apps open instantly. The screen is bright and vivid.",
+        "review_id": "RV000056"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "Hal Jordan",
+        "content": "Includes a charger and case in the box! Other companies need to learn from Xiaomi.",
+        "review_id": "RV000060"
+      }
+    ]
+  },
+  {
+    "product_name": "Google Pixel 8 Pro",
+    "product_id": "HE2333",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "TechFanatic",
+        "content": "7 years of updates! That's insane value. The screen is super bright and the Bay Blue color looks stunning.",
+        "review_id": "RV000063"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "John Smith",
+        "content": "Solid phone. The temperature sensor is weird and I never use it, but everything else is top notch.",
+        "review_id": "RV000066"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Lisa Ray",
+        "content": "Love the matte back glass, no fingerprints! Face unlock works for banking apps now, which is a huge plus.",
+        "review_id": "RV000070"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "Nancy Drew",
+        "content": "The 5x telephoto lens is sharp. I took photos of birds in my backyard and the detail is amazing.",
+        "review_id": "RV000073"
+      },
+      {
+        "rating": 1,
+        "source": "Walmart",
+        "reviewer_name": "AngryCustomer",
+        "content": "My unit had a scrolling stutter issue. Very jarring for a 'Pro' phone. Returned it.",
+        "review_id": "RV000076"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "Samantha W.",
+        "content": "Audio Magic Eraser allows me to remove wind noise from my videos. As a vlogger, this is essential.",
+        "review_id": "RV000079"
+      }
+    ]
+  },
+  {
+    "product_name": "MacBook Pro 14\" M3",
+    "product_id": "SV2430",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "StudentLife",
+        "content": "Expensive, but it will last me all 4 years of college. The speakers sound like a home theater system.",
+        "review_id": "RV000083"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "DesignerJane",
+        "content": "The XDR display with 120Hz ProMotion makes everything look fluid. Color accuracy is perfect for my design work.",
+        "review_id": "RV000086"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "MusicMaker",
+        "content": "Logic Pro runs so smooth. I can have 50 tracks with plugins and no stutter. Best laptop for musicians.",
+        "review_id": "RV000089"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "ExecTom",
+        "content": "The keyboard is fantastic. Tactile and clicky. The trackpad is simply the industry standard. Nothing comes close.",
+        "review_id": "RV000093"
+      },
+      {
+        "rating": 3,
+        "source": "Walmart",
+        "reviewer_name": "BudgetConscious",
+        "content": "Overpriced upgrades. To get decent RAM and SSD, the price jumps by hundreds of dollars.",
+        "review_id": "RV000096"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "DeveloperX",
+        "content": "Docker containers start up in seconds. Great machine for backend development.",
+        "review_id": "RV000099"
+      }
+    ]
+  },
+  {
+    "product_name": "Dell XPS 13 Plus",
+    "product_id": "DM2527",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "BusinessPro",
+        "content": "Incredibly portable and light. The screen is vibrant. Battery life is average, gets me through about 6 hours.",
+        "review_id": "RV000103"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "StudentA",
+        "content": "Great for typing papers and web browsing. The OLED screen option is worth the extra money.",
+        "review_id": "RV000106"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "VisualArtist",
+        "content": "The 3.5K OLED display is breathtaking. Blacks are perfect. Editing photos on this is a joy.",
+        "review_id": "RV000110"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Traveler",
+        "content": "Fits in any bag. The charger is small too. Perfect companion for frequent flyers.",
+        "review_id": "RV000113"
+      },
+      {
+        "rating": 3,
+        "source": "Walmart",
+        "reviewer_name": "ValueSeeker",
+        "content": "Overpriced. You are paying for the design. You can get better specs for cheaper in the regular XPS 13.",
+        "review_id": "RV000117"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "HappyUser",
+        "content": "Zero issues so far. Design is a conversation starter at coffee shops. Love it.",
+        "review_id": "RV000120"
+      }
+    ]
+  },
+  {
+    "product_name": "Lenovo Legion 7",
+    "product_id": "OD2624",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "BuildQualityFan",
+        "content": "Full metal build feels premium. No keyboard flex. It's heavy, but it feels like a tank.",
+        "review_id": "RV000123"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "StudentGamer",
+        "content": "Battery life is poor, maybe 3-4 hours for school work. But for gaming plugged in, it's unbeatable.",
+        "review_id": "RV000126"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "ProGamer",
+        "content": "High refresh rate screen makes shooters feel incredibly smooth. Minimal ghosting.",
+        "review_id": "RV000130"
+      },
+      {
+        "rating": 3,
+        "source": "Walmart",
+        "reviewer_name": "BloatwareBad",
+        "content": "Came with too much pre-installed McAfee and other junk. Took me an hour to clean it up.",
+        "review_id": "RV000133"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "Sarah K.",
+        "content": "I love the minimalistic design when the RGB is off. I can bring this to a meeting without looking unprofessional.",
+        "review_id": "RV000136"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "CasualGamer",
+        "content": "Overkill for what I play, but I love it. The screen is so bright I can play in a sunlit room.",
+        "review_id": "RV000139"
+      }
+    ]
+  },
+  {
+    "product_name": "Asus ROG Strix G16",
+    "product_id": "ZU2721",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "BudgetGamer",
+        "content": "Best performance per dollar. It beats laptops that cost $500 more. Highly recommended.",
+        "review_id": "RV000143"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "TravelingGamer",
+        "content": "Bulky but fits in my backpack. The battery life is actually decent for a gaming laptop if you turn off the GPU.",
+        "review_id": "RV000146"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "StudentB",
+        "content": "Loud fans, but speakers are good enough to cover it. The numpad on the trackpad is a neat trick.",
+        "review_id": "RV000149"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "HappyCustomer",
+        "content": "Runs everything I throw at it. The i9 processor shreds through video rendering tasks.",
+        "review_id": "RV000152"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "HeavyLifter",
+        "content": "It's heavy, but solid. The hinges are strong. Screen doesn't wobble when typing.",
+        "review_id": "RV000155"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Mike J.",
+        "content": "Good value. The plastic chassis attracts fingerprints but easy to clean.",
+        "review_id": "RV000158"
+      }
+    ]
+  },
+  {
+    "product_name": "MSI Raider GE78",
+    "product_id": "KL2818",
+    "reviews": [
+      {
+        "rating": 3,
+        "source": "Walmart",
+        "reviewer_name": "Commuter",
+        "content": "Way too bulky. It barely fits in my 17-inch laptop bag. This is not a portable machine.",
+        "review_id": "RV000163"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "GamerOne",
+        "content": "MSI OverBoost Ultra technology is real. The GPU and CPU both run at max wattage without throttling.",
+        "review_id": "RV000166"
+      },
+      {
+        "rating": 3,
+        "source": "Walmart",
+        "reviewer_name": "PlasticHater",
+        "content": "For a $3000 laptop, there is too much plastic in the chassis. Expected more metal.",
+        "review_id": "RV000169"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "StreamerPro",
+        "content": "The 1080p webcam with privacy shutter is a nice touch. Good enough for my Twitch streams.",
+        "review_id": "RV000173"
+      },
+      {
+        "rating": 3,
+        "source": "Walmart",
+        "reviewer_name": "BatteryUser",
+        "content": "Don't expect to use this away from the wall. 99.9Whr battery drains in 2 hours of light use.",
+        "review_id": "RV000176"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "SpeedDemon",
+        "content": "PCIe Gen 5 SSD support ensures this laptop won't be obsolete anytime soon.",
+        "review_id": "RV000179"
+      }
+    ]
+  },
+  {
+    "product_name": "iPad Pro M4",
+    "product_id": "VC2915",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "StudentMed",
+        "content": "Overkill for taking notes, but it's so light in my bag. The battery lasts all day easily.",
+        "review_id": "RV000183"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "BusinessTraveler",
+        "content": "The new Magic Keyboard with the aluminum palm rest feels just like a MacBook. Very premium typing experience.",
+        "review_id": "RV000186"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "Gary V.",
+        "content": "FaceID is now in landscape mode! Finally! Makes so much more sense for a 'laptop' replacement.",
+        "review_id": "RV000190"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "ParentLife",
+        "content": "My kids love it for games. The graphics are console-quality. Just wish it was more durable.",
+        "review_id": "RV000193"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "MusicProducer",
+        "content": "Logic Pro for iPad on the M4 is a studio in your backpack. The AI session players are fun.",
+        "review_id": "RV000196"
+      },
+      {
+        "rating": 3,
+        "source": "Walmart",
+        "reviewer_name": "AccessoryHater",
+        "content": "Why does it not support the old Apple Pencil 2? Forced upgrade is greedy.",
+        "review_id": "RV000199"
+      }
+    ]
+  },
+  {
+    "product_name": "Samsung Galaxy Tab S9 Ultra",
+    "product_id": "GT3012",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "ArtistJane",
+        "content": "The S-Pen feels great, very low latency. I love that it charges magnetically on the back, though it can get knocked off easily.",
+        "review_id": "RV000203"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "StudentPro",
+        "content": "Great for taking notes. The screen allows for three full-sized apps open at once. Expensive, but worth it for productivity.",
+        "review_id": "RV000206"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "CreativeMind",
+        "content": "Clip Studio Paint runs flawlessly. This is the best drawing tablet on the market right now.",
+        "review_id": "RV000210"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "TechReviewer",
+        "content": "Build quality is premium. It's impossibly thin. Just be careful not to bend it.",
+        "review_id": "RV000213"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "OfficeWorker",
+        "content": "Second Screen feature works great with my Windows laptop. Instant portable monitor.",
+        "review_id": "RV000216"
+      },
+      {
+        "rating": 3,
+        "source": "Walmart",
+        "reviewer_name": "HeavyHands",
+        "content": "Did I mention it's heavy? You cannot hold this one-handed for more than 5 minutes.",
+        "review_id": "RV000219"
+      }
+    ]
+  },
+  {
+    "product_name": "Apple Watch Series 10",
+    "product_id": "RK3109",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "TechStyle",
+        "content": "Got the Jet Black aluminum finish. It looks incredibly sleek, almost like the liquid metal of old iPhones.",
+        "review_id": "RV000223"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "MomOfTwo",
+        "content": "Faster charging is a lifesaver. I can charge it while showering and it's ready for the night.",
+        "review_id": "RV000226"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "SleepyHead",
+        "content": "Comfortable to wear to bed. The thinner profile doesn't get caught on my sheets.",
+        "review_id": "RV000230"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "GiftGiver",
+        "content": "Bought for my husband. He loves the bigger screen compared to his old Series 6.",
+        "review_id": "RV000233"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "SeniorCitizen",
+        "content": "Fall detection gives me confidence. The screen is bright and easy to read in the sun.",
+        "review_id": "RV000237"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "DailyDriver",
+        "content": "The best smartwatch for iPhone users. It just works seamlessly.",
+        "review_id": "RV000240"
+      }
+    ]
+  },
+  {
+    "product_name": "Xiaomi Smart Band 8",
+    "product_id": "CB3206",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "Fashionista",
+        "content": "Love the necklace mode! It looks like a piece of jewelry, not a fitness tracker. Gold frame is chic.",
+        "review_id": "RV000243"
+      },
+      {
+        "rating": 2,
+        "source": "Walmart",
+        "reviewer_name": "StrapIssues",
+        "content": "The new strap mechanism looks nice but my old Band 7 straps don't fit. Annoying.",
+        "review_id": "RV000246"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "FitnessStarter",
+        "content": "Perfect first tracker. Counts steps, heart rate, and O2 levels reliably. Simple and effective.",
+        "review_id": "RV000249"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "TechSaver",
+        "content": "Why pay $400 for a watch when this does 90% of the same things for $40? Great value.",
+        "review_id": "RV000252"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "StudentC",
+        "content": "Notifications are readable. Emoji support is limited but good enough to see who is texting.",
+        "review_id": "RV000256"
+      },
+      {
+        "rating": 3,
+        "source": "Walmart",
+        "reviewer_name": "NFCUser",
+        "content": "Global version doesn't have NFC for payments. Very disappointed as the Chinese version has it.",
+        "review_id": "RV000259"
+      }
+    ]
+  },
+  {
+    "product_name": "Sony WH-1000XM5",
+    "product_id": "NS3303",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "CallMaster",
+        "content": "Microphone quality is vastly improved. Finally, I can use Sony headphones for Zoom calls without sounding like a robot.",
+        "review_id": "RV000263"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "StudentLife",
+        "content": "Battery life is solid. 30 hours with ANC on gets me through a whole week of study sessions.",
+        "review_id": "RV000266"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "DesignFan",
+        "content": "The new design is sleek and modern. The matte finish resists fingerprints nicely.",
+        "review_id": "RV000269"
+      },
+      {
+        "rating": 3,
+        "source": "Walmart",
+        "reviewer_name": "PriceWatch",
+        "content": "Too expensive. You can get the XM4 for much cheaper and they are 90% as good.",
+        "review_id": "RV000272"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "CodingFocus",
+        "content": "I wear these for 8 hours a day coding. They are comfortable enough and the silence helps me focus.",
+        "review_id": "RV000276"
+      },
+      {
+        "rating": 3,
+        "source": "Walmart",
+        "reviewer_name": "WindNoise",
+        "content": "ANC struggles a bit with strong wind outdoors. It creates a buffeting sound.",
+        "review_id": "RV000279"
+      }
+    ]
+  },
+  {
+    "product_name": "Bose QuietComfort Ultra",
+    "product_id": "YJ3400",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "Traveler",
+        "content": "Better ANC than Sony. It completely silences the low rumble of the airplane engine.",
+        "review_id": "RV000283"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Commuter",
+        "content": "They fold! Thank you Bose. Fits easily in my small bag unlike the Sony XM5.",
+        "review_id": "RV000286"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "StyleIcon",
+        "content": "The White Smoke color is beautiful. The metal arms give it a luxury feel.",
+        "review_id": "RV000290"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "AudioGuy",
+        "content": "aptX Adaptive support is great for Android users. Low latency for watching videos.",
+        "review_id": "RV000293"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "GlassesWearer",
+        "content": "Clamping force is perfect. Does not hurt my head even while wearing thick glasses.",
+        "review_id": "RV000297"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Techie",
+        "content": "On-head detection works fast. Pause/play is instant. Premium experience overall.",
+        "review_id": "RV000300"
+      }
+    ]
+  },
+  {
+    "product_name": "AirPods Pro 2",
+    "product_id": "JA3497",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "GymRat",
+        "content": "Fit is great, they don't fall out during runs. Transparency mode sounds so natural, like I'm not wearing anything.",
+        "review_id": "RV000303"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Commuter",
+        "content": "Battery life is decent. The charging case holds a lot of charge. Great for long trips.",
+        "review_id": "RV000306"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "StudentA",
+        "content": "Expensive, but the ecosystem integration is seamless. Switching from iPhone to Mac is instant.",
+        "review_id": "RV000309"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "Traveler",
+        "content": "Conversation Awareness works perfectly. I can order coffee without taking them out.",
+        "review_id": "RV000312"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "SleepUser",
+        "content": "Comfortable enough to sleep in. ANC blocks out my partner's snoring.",
+        "review_id": "RV000315"
+      },
+      {
+        "rating": 3,
+        "source": "Walmart",
+        "reviewer_name": "PriceWatch",
+        "content": "Good, but wait for a sale. $250 is steep for earbuds that will likely die in 3 years due to battery degradation.",
+        "review_id": "RV000318"
+      }
+    ]
+  },
+  {
+    "product_name": "Marshall Emberton II",
+    "product_id": "UR3594",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "DesignLover",
+        "content": "The brass joystick knob is so satisfying to use. Build quality is rugged and waterproof.",
+        "review_id": "RV000323"
+      },
+      {
+        "rating": 2,
+        "source": "Walmart",
+        "reviewer_name": "FeatureSeeker",
+        "content": "No microphone? In 2024? I can't take calls on this which is a major annoyance for a portable speaker.",
+        "review_id": "RV000326"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "OutdoorGuy",
+        "content": "IP67 rating is legit. Dropped it in the mud, washed it off with a hose, and it kept playing.",
+        "review_id": "RV000329"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "ClassicRock",
+        "content": "Vocals are crystal clear. Listening to Queen on this is a joy. Separation of instruments is good.",
+        "review_id": "RV000332"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "HappyCamper",
+        "content": "Charging is fast. 20 minutes charge gives me hours of playtime. USB-C is convenient.",
+        "review_id": "RV000336"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Listener",
+        "content": "Balanced sound signature. Doesn't fatigue my ears even after listening for hours.",
+        "review_id": "RV000339"
+      }
+    ]
+  },
+  {
+    "product_name": "GoPro Hero 12",
+    "product_id": "FI3691",
+    "reviews": [
+      {
+        "rating": 3,
+        "source": "Walmart",
+        "reviewer_name": "MapUser",
+        "content": "They removed the GPS module. This is a massive downgrade for anyone who uses stickers for speed and elevation.",
+        "review_id": "RV000343"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "ProShooter",
+        "content": "10-bit color makes grading footage so much easier. The Log profile is very flat and professional.",
+        "review_id": "RV000346"
+      },
+      {
+        "rating": 3,
+        "source": "Walmart",
+        "reviewer_name": "LowLightCritic",
+        "content": "Low light performance is still mediocre. It gets grainy quickly once the sun goes down.",
+        "review_id": "RV000350"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "TimeLapser",
+        "content": "Night Effects for star trails are so easy to use. Got an amazing shot on my first try.",
+        "review_id": "RV000353"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "SocialMedia",
+        "content": "HDR video looks vibrant. Highlights don't get blown out in bright sunlight anymore.",
+        "review_id": "RV000356"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "AudioPro",
+        "content": "Timecode sync is a pro feature that makes multi-cam editing a breeze. Very underrated feature.",
+        "review_id": "RV000359"
+      }
+    ]
+  },
+  {
+    "product_name": "DJI Mini 4 Pro",
+    "product_id": "QZ3788",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "VideoPro",
+        "content": "4K 60fps HDR footage is stunning. Dynamic range is improved over the Mini 3 Pro. D-Log M is great for grading.",
+        "review_id": "RV000363"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "BeginnerFlyer",
+        "content": "ActiveTrack 360 is amazing. It follows me while biking and dodges trees automatically. Almost crash-proof.",
+        "review_id": "RV000366"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "ControllerFan",
+        "content": "The RC 2 controller with the built-in screen is worth the extra cost. Screen is bright and phone-free flying is best.",
+        "review_id": "RV000369"
+      },
+      {
+        "rating": 3,
+        "source": "Walmart",
+        "reviewer_name": "WindyDay",
+        "content": "It's light, so it struggles a bit in strong winds compared to the Mavic 3. You get wind warnings often.",
+        "review_id": "RV000372"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "TechLover",
+        "content": "The augmented reality RTH path on the screen is so cool. You can see exactly where it will fly home.",
+        "review_id": "RV000376"
+      },
+      {
+        "rating": 3,
+        "source": "Walmart",
+        "reviewer_name": "FilterNeed",
+        "content": "Fixed aperture means you definitely need ND filters for video. Factor that into the cost.",
+        "review_id": "RV000379"
+      }
+    ]
+  },
+  {
+    "product_name": "Canon EOS R6 Mark II",
+    "product_id": "BQ3885",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "ActionFan",
+        "content": "40 fps electronic shutter is insane for sports. I can catch the exact moment the ball hits the bat.",
+        "review_id": "RV000383"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "LowLight",
+        "content": "Low light performance is stellar. Clean images even at ISO 12800. Great for wedding reception shots.",
+        "review_id": "RV000386"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "Vlogger",
+        "content": "The autofocus in video mode is reliable. I can trust it to keep me in focus while I move around.",
+        "review_id": "RV000389"
+      },
+      {
+        "rating": 3,
+        "source": "Walmart",
+        "reviewer_name": "ScreenCritic",
+        "content": "The EVF and rear screen resolution could be higher. Sony's screens look better at this price point.",
+        "review_id": "RV000392"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "WeddingPro",
+        "content": "Dual card slots are essential for my work. The backup recording gives me peace of mind.",
+        "review_id": "RV000396"
+      },
+      {
+        "rating": 3,
+        "source": "Walmart",
+        "reviewer_name": "MenuHater",
+        "content": "Canon menus are generally good but there are so many settings now it can be overwhelming.",
+        "review_id": "RV000399"
+      }
+    ]
+  },
+  {
+    "product_name": "Sony A7 IV",
+    "product_id": "MH3982",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "PortraitPro",
+        "content": "Real-time Eye AF for humans and animals is incredible. My hit rate for sharp photos is nearly 100%.",
+        "review_id": "RV000403"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "ContentCreator",
+        "content": "10-bit 4:2:2 internal recording gives so much room for color grading. S-Cinetone looks great straight out of camera.",
+        "review_id": "RV000406"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "BirdWatcher",
+        "content": "Bird Eye AF is magic. It finds the eye even through branches. Best upgrade from my DSLR.",
+        "review_id": "RV000410"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "EventShooter",
+        "content": "Dual card slots (one CFexpress Type A) are essential for redundancy. Buffer clears fast.",
+        "review_id": "RV000413"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "LowLight",
+        "content": "ISO performance is great up to 6400. Noise is very manageable.",
+        "review_id": "RV000416"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "Traveler",
+        "content": "Battery life (NP-FZ100) is fantastic. Lasts me a whole day of shooting stills.",
+        "review_id": "RV000419"
+      }
+    ]
+  },
+  {
+    "product_name": "Logitech MX Master 3S",
+    "product_id": "XY4079",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "CodingPro",
+        "content": "MagSpeed scroll wheel is addictive. Scanning through thousands of lines of code in a second is satisfying.",
+        "review_id": "RV000423"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "OfficeWorker",
+        "content": "Battery life is insane. I haven't charged it in 2 months. USB-C charging is convenient.",
+        "review_id": "RV000426"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "ErgoFan",
+        "content": "The shape is perfect. My hand rests naturally. The rubber texture feels premium.",
+        "review_id": "RV000430"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "MacUser",
+        "content": "Works great with macOS. Gestures button on the thumb rest is very useful for Mission Control.",
+        "review_id": "RV000433"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "HappyBuyer",
+        "content": "Expensive but worth every penny. You use a mouse 8 hours a day, invest in a good one.",
+        "review_id": "RV000437"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Gifted",
+        "content": "Received as a gift. I can never go back to a regular mouse again.",
+        "review_id": "RV000440"
+      }
+    ]
+  },
+  {
+    "product_name": "Razer DeathAdder V3 Pro",
+    "product_id": "IP4176",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "CompGamer",
+        "content": "Great mouse, but for the price, the 4K Hz dongle should be included, not sold separately.",
+        "review_id": "RV000443"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "TechReviewer",
+        "content": "Optical switches are snappy and won't double click. Click feel is a bit hollow but very fast.",
+        "review_id": "RV000446"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "CSGOPLAYER",
+        "content": "Replaced my old DeathAdder Elite. The weight reduction is shocking. Can flick shots much faster.",
+        "review_id": "RV000450"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "MouseModder",
+        "content": "Feet are decent PTFE, glide is smooth. I replaced them with glass skates and it's even better.",
+        "review_id": "RV000453"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "ReflexKing",
+        "content": "Latency is non-existent. Razer HyperSpeed wireless is just as fast as wired.",
+        "review_id": "RV000457"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "SetupBuilder",
+        "content": "White version looks clean. Matches my white keyboard perfectly.",
+        "review_id": "RV000460"
+      }
+    ]
+  },
+  {
+    "product_name": "SteelSeries Apex Pro TKL",
+    "product_id": "TG4273",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "GamerDad",
+        "content": "The OLED smart display is a fun gimmick. I put a gif of my cat on it. Useful for changing settings without software.",
+        "review_id": "RV000463"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "WristHealth",
+        "content": "Comes with a magnetic wrist rest which is soft and comfortable. A nice inclusion.",
+        "review_id": "RV000466"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "Competitive",
+        "content": "Build quality is solid. Aluminum top plate feels sturdy. Cable routing underneath is helpful.",
+        "review_id": "RV000470"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "TechUser",
+        "content": "Passthrough USB port is convenient for plugging in my mouse dongle.",
+        "review_id": "RV000473"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "SetupClean",
+        "content": "TKL is the perfect size. Dedicated media controls and volume roller are super convenient.",
+        "review_id": "RV000477"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "MacGamer",
+        "content": "Works fine on Mac, though the software is a bit buggy sometimes.",
+        "review_id": "RV000480"
+      }
+    ]
+  },
+  {
+    "product_name": "Keychron K6",
+    "product_id": "EX4370",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "CompactFan",
+        "content": "65% layout is perfect. You keep the arrow keys but save so much desk space. Great for small desks.",
+        "review_id": "RV000483"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Modder",
+        "content": "Great base for modding. Added foam inside and lubed the stabilizers, now it sounds like a $300 board.",
+        "review_id": "RV000486"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "Typist",
+        "content": "Gateron Brown switches feel great. Tactile but not too loud for the office.",
+        "review_id": "RV000490"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Minimalist",
+        "content": "Looks clean and professional. No 'gamery' fonts on the keycaps.",
+        "review_id": "RV000493"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "HappyUser",
+        "content": "Excellent value. It has features that usually cost double. Keychron is the goat.",
+        "review_id": "RV000497"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "SetupBuilder",
+        "content": "Wireless mode cleans up my setup. Looks great on a desk mat.",
+        "review_id": "RV000500"
+      }
+    ]
+  },
+  {
+    "product_name": "Razer BlackShark V2 Pro",
+    "product_id": "PO4467",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "FpsLegend",
+        "content": "THX Spatial Audio actually helps in Siege. I can hear footsteps exactly where they are coming from.",
+        "review_id": "RV000503"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "ConsoleGamer",
+        "content": "Works great on PS5, but you lose some of the Synapse software features. Still sounds amazing though.",
+        "review_id": "RV000506"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "TechReviewer",
+        "content": "Build quality is improved. The reinforced sliders feel much sturdier than the V2 non-pro.",
+        "review_id": "RV000510"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "ValueKing",
+        "content": "Expensive, but you get what you pay for. The mic quality alone justifies the price tag.",
+        "review_id": "RV000513"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "GiftIdea",
+        "content": "Best gift for a teen gamer. My son loves it and uses it for school and gaming.",
+        "review_id": "RV000517"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "SpectacleUser",
+        "content": "Glasses friendly! The foam is soft enough that it doesn't press the frames into my temples.",
+        "review_id": "RV000520"
+      }
+    ]
+  },
+  {
+    "product_name": "Elgato Stream Deck MK.2",
+    "product_id": "AF4564",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "TechGuy",
+        "content": "Software is powerful. The plugin store has everything you need from Spotify to Philips Hue control.",
+        "review_id": "RV000523"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "EditorOne",
+        "content": "Great for video editing. I mapped all my Premiere Pro tools to the keys with custom icons.",
+        "review_id": "RV000526"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "HomeAutomation",
+        "content": "Controls my entire smart home. Lights, AC, locks - all from my desk.",
+        "review_id": "RV000530"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "SimRacer",
+        "content": "Perfect as a button box for sim racing. Ignition, lights, wipers all mapped.",
+        "review_id": "RV000533"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "CleanSetup",
+        "content": "Build quality is solid. The buttons have a nice tactile mushiness to them.",
+        "review_id": "RV000537"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "HappyUser",
+        "content": "Updates are frequent. Elgato keeps adding new features like the dial support for the Plus model.",
+        "review_id": "RV000540"
+      }
+    ]
+  },
+  {
+    "product_name": "Samsung T7 Shield SSD",
+    "product_id": "LW4661",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "TechSavvy",
+        "content": "Consistent speeds. Sustained write performance is much better than the regular T7.",
+        "review_id": "RV000543"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Gamer",
+        "content": "Use it as extended storage for my PS5. Loads PS4 games very quickly.",
+        "review_id": "RV000546"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "ContentCreator",
+        "content": "Small and compact. Fits in my camera bag easily. 4TB capacity is huge.",
+        "review_id": "RV000550"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Student",
+        "content": "Great for school. I keep all my projects on it and switch between lab computers.",
+        "review_id": "RV000553"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "HappyCustomer",
+        "content": "Plug and play. No formatting needed for Windows. Encryption software is easy to use.",
+        "review_id": "RV000557"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "ITGuy",
+        "content": "Great for booting portable OS images. IOPS performance is solid.",
+        "review_id": "RV000560"
+      }
+    ]
+  },
+  {
+    "product_name": "WD Black SN850X",
+    "product_id": "WN4758",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "GameMode",
+        "content": "Game Mode 2.0 in the software actually seems to reduce stuttering in open world games.",
+        "review_id": "RV000563"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Upgrader",
+        "content": "Easy to install. The cloning software (Acronis) worked flawlessly to move my OS.",
+        "review_id": "RV000566"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "ConsoleFan",
+        "content": "Installation in PS5 took 2 minutes. Sony recommends this drive for a reason.",
+        "review_id": "RV000570"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "LaptopUser",
+        "content": "Put this in my gaming laptop. Battery life took a small hit due to power draw, but speed is worth it.",
+        "review_id": "RV000573"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "HappyGamer",
+        "content": "Consistent performance even when the drive is near full. No slowdowns.",
+        "review_id": "RV000577"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "SystemBuilder",
+        "content": "Package is minimal. Just the drive. Would be nice if it included a mounting screw.",
+        "review_id": "RV000580"
+      }
+    ]
+  },
+  {
+    "product_name": "Seagate One Touch HDD",
+    "product_id": "HE4855",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "MacUser",
+        "content": "Comes formatted for exFAT so it works on Mac and PC out of the box. Very convenient.",
+        "review_id": "RV000583"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "ConsoleGamer",
+        "content": "Works great for PS4 games storage on my PS5. Can't play PS5 games off it, but good for archiving.",
+        "review_id": "RV000586"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "SecureUser",
+        "content": "Password protection feature gives me peace of mind if I lose it.",
+        "review_id": "RV000590"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "GiftBuyer",
+        "content": "Good value gift for parents to backup their photos. Easy software setup.",
+        "review_id": "RV000593"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "MovieBuff",
+        "content": "Holds my entire Plex library. Plugs into my Nvidia Shield and works great.",
+        "review_id": "RV000597"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "EverydayUser",
+        "content": "It's a hard drive. It stores stuff. It works. Solid 4 stars.",
+        "review_id": "RV000600"
+      }
+    ]
+  },
+  {
+    "product_name": "Anker PowerCore 20,000mAh",
+    "product_id": "SV4952",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "TechMom",
+        "content": "Supports fast charging! My phone went from 20% to 80% in about 35 minutes. Love Anker products.",
+        "review_id": "RV000603"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "ValueHunter",
+        "content": "Good price for the capacity. The matte finish is nice but scratches easily.",
+        "review_id": "RV000606"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "Hiker",
+        "content": "Durable build. Survived being dropped on a rock. Still works perfectly.",
+        "review_id": "RV000609"
+      },
+      {
+        "rating": 3,
+        "source": "Walmart",
+        "reviewer_name": "OldSchool",
+        "content": "Still uses Micro-USB to charge the bank? Come on, it's 2024. Everything should be USB-C input.",
+        "review_id": "RV000612"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "HappyCustomer",
+        "content": "Best value power bank on the market. I own three of them for the whole family.",
+        "review_id": "RV000615"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "EmergencyPrep",
+        "content": "Bought for my hurricane kit. Holds its charge for months when stored. Peace of mind.",
+        "review_id": "RV000619"
+      }
+    ]
+  },
+  {
+    "product_name": "Baseus GaN 65W Charger",
+    "product_id": "DM5049",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "TechDeal",
+        "content": "GaN technology is amazing. Incredible power in such a small brick. Baseus is a solid brand.",
+        "review_id": "RV000623"
+      },
+      {
+        "rating": 2,
+        "source": "Walmart",
+        "reviewer_name": "LooseFit",
+        "content": "The weight of the charger makes it fall out of loose wall outlets easily. Needs a tighter fit.",
+        "review_id": "RV000626"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "ValueKing",
+        "content": "Much cheaper than the official Apple chargers and does more. No brainer purchase.",
+        "review_id": "RV000629"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "DesignFan",
+        "content": "Sleek design. The blue LED indicator is not too bright at night.",
+        "review_id": "RV000632"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "MacAirUser",
+        "content": "Charges my MacBook Air M2 quickly. Smaller than the stock charger.",
+        "review_id": "RV000636"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "FastCharge",
+        "content": "PD 3.0 and QC 4+ support means almost any device fast charges. Very versatile.",
+        "review_id": "RV000639"
+      }
+    ]
+  },
+  {
+    "product_name": "Ugreen 100W USB-C Hub",
+    "product_id": "OD5146",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "PowerPass",
+        "content": "100W PD passthrough is great. Keeps my laptop charged while using all the other ports.",
+        "review_id": "RV000643"
+      },
+      {
+        "rating": 2,
+        "source": "Walmart",
+        "reviewer_name": "ShortCable",
+        "content": "The built-in cable is way too short. It dangles in the air when my laptop is on a stand.",
+        "review_id": "RV000646"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "DexUser",
+        "content": "Works perfect for Samsung DeX. Instant desktop experience from my phone.",
+        "review_id": "RV000649"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Student",
+        "content": "Compact enough for my pencil case. Great for connecting to projectors at school.",
+        "review_id": "RV000652"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "ReviewerX",
+        "content": "Ugreen is becoming my favorite brand for cables and hubs. Reliable quality.",
+        "review_id": "RV000656"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "iPadUser",
+        "content": "Works with iPad Pro M1. Can connect mouse and keyboard easily.",
+        "review_id": "RV000659"
+      }
+    ]
+  },
+  {
+    "product_name": "TP-Link Archer AX72",
+    "product_id": "ZU5243",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "EasySetup",
+        "content": "The Tether app makes setup a breeze. I was up and running in 10 minutes. Parental controls are easy to use.",
+        "review_id": "RV000663"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "ValuePick",
+        "content": "Great specs for the price. AX5400 speed is overkill for most but good for future proofing.",
+        "review_id": "RV000666"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "Streamer",
+        "content": "4K streaming is buttery smooth on multiple TVs simultaneously. Bandwidth management works well.",
+        "review_id": "RV000670"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "OfficeUser",
+        "content": "USB 3.0 port allows for basic NAS functionality. Good for sharing files locally.",
+        "review_id": "RV000673"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "Parents",
+        "content": "Love being able to pause internet for dinner time using the app. Kids hate it, I love it.",
+        "review_id": "RV000677"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Reliable",
+        "content": "Uptime is great. Hasn't crashed once in 3 months of use.",
+        "review_id": "RV000680"
+      }
+    ]
+  },
+  {
+    "product_name": "Google Nest WiFi Pro",
+    "product_id": "KL5340",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "SimpleUser",
+        "content": "Setup is foolproof with the Google Home app. Perfect for people who aren't tech savvy.",
+        "review_id": "RV000683"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "MatterUser",
+        "content": "It's a Matter hub too! Controls my smart lights and Thread devices instantly.",
+        "review_id": "RV000686"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "Upgrade",
+        "content": "Upgraded from original Google WiFi. Speed difference is night and day.",
+        "review_id": "RV000690"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "AppUser",
+        "content": "The app gives good insights on network usage. You can see which device is hogging bandwidth.",
+        "review_id": "RV000693"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "HappyCamper",
+        "content": "Set it and forget it. Haven't touched the settings since I bought it. Just reliable internet.",
+        "review_id": "RV000697"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Techie",
+        "content": "No 2.5G or 10G WAN port. Capped at 1 Gigabit. Not future proof for fiber plans >1Gbps.",
+        "review_id": "RV000700"
+      }
+    ]
+  },
+  {
+    "product_name": "Xiaomi Smart Camera C400",
+    "product_id": "VC5437",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "PetOwner",
+        "content": "Great for watching my dog. The 360-degree rotation covers the whole living room. Two-way audio is clear.",
+        "review_id": "RV000703"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "NightOwl",
+        "content": "Night vision is clear, no red glow LEDs which is nice. Doesn't disturb the baby.",
+        "review_id": "RV000706"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "SafetyFirst",
+        "content": "I use it as a baby monitor. Cry detection is a lifesaver feature.",
+        "review_id": "RV000710"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Connectivity",
+        "content": "Supports dual-band WiFi (2.4 and 5GHz). Connection is much more stable on 5GHz.",
+        "review_id": "RV000713"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "Grandma",
+        "content": "My son set it up for me. I can talk to my grandkids through it easily.",
+        "review_id": "RV000717"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Renter",
+        "content": "Perfect for apartments. No drilling needed, just sit it on a table.",
+        "review_id": "RV000720"
+      }
+    ]
+  },
+  {
+    "product_name": "Ezviz C6N 1080P",
+    "product_id": "GT5534",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "DogWatcher",
+        "content": "I bought this to watch my dog. It sends me alerts when she barks. Very useful.",
+        "review_id": "RV000723"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "NightVision",
+        "content": "Smart IR works well. It adjusts intensity so faces don't get blown out in night mode.",
+        "review_id": "RV000726"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "ValueBuyer",
+        "content": "For $25 you cannot go wrong. I have one in every room.",
+        "review_id": "RV000730"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "TechGuy",
+        "content": "Works with Alexa Echo Show. 'Alexa show me the nursery' works 9/10 times.",
+        "review_id": "RV000733"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "PeaceOfMind",
+        "content": "Great entry level security camera. Notifications are instant on my phone.",
+        "review_id": "RV000737"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "RenterFriendly",
+        "content": "Cable is long enough to reach most outlets. Good product.",
+        "review_id": "RV000740"
+      }
+    ]
+  },
+  {
+    "product_name": "Philips Smart LED Bulb",
+    "product_id": "RK5631",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "MoodSetter",
+        "content": "The 'Candlelight' scene is perfect for dinner. Changes the whole vibe of the room.",
+        "review_id": "RV000743"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Reliability",
+        "content": "I've had these for 5 years and not one has burned out. Quality engineering.",
+        "review_id": "RV000746"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "PartyHost",
+        "content": "Syncs with Spotify! My house turns into a disco. Friends love it.",
+        "review_id": "RV000750"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "EcoFriendly",
+        "content": "Energy efficient. My electric bill went down after switching the whole house to these.",
+        "review_id": "RV000753"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "SimpleUser",
+        "content": "My 70-year-old dad figured it out. The app is very intuitive.",
+        "review_id": "RV000757"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "GiftIdea",
+        "content": "Starter kit is a great gift. Once you get one, you want to replace every light in the house.",
+        "review_id": "RV000760"
+      }
+    ]
+  },
+  {
+    "product_name": "Xiaomi Mi Air Purifier 4",
+    "product_id": "CB5728",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "TechGuy",
+        "content": "The OLED screen showing PM2.5 levels is very cool. It reacts instantly when I start cooking.",
+        "review_id": "RV000763"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "DesignFan",
+        "content": "Sleek, modern design. Doesn't look like a medical device like other purifiers.",
+        "review_id": "RV000766"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "SmartUser",
+        "content": "Automation works great. I have it turn on Turbo mode automatically if PM2.5 goes above 50.",
+        "review_id": "RV000770"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Reviewer123",
+        "content": "Good airflow. It actually circulates the air in the room well, doubling as a weak fan.",
+        "review_id": "RV000773"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "GermPhobe",
+        "content": "Peace of mind during flu season. High CADR rate cleans the room multiple times an hour.",
+        "review_id": "RV000777"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "DustBuster",
+        "content": "I notice way less dust settling on my furniture since I started using this.",
+        "review_id": "RV000780"
+      }
+    ]
+  },
+  {
+    "product_name": "Dyson V15 Detect",
+    "product_id": "NS5825",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "TechLover",
+        "content": "The LCD screen counting particles is a gimmick but satisfying to watch. Auto mode adjusts suction perfectly.",
+        "review_id": "RV000783"
+      },
+      {
+        "rating": 2,
+        "source": "Walmart",
+        "reviewer_name": "PriceHater",
+        "content": "$750 for a vacuum? It cleans well, but not 3x better than a $250 Shark.",
+        "review_id": "RV000786"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "Satisfied",
+        "content": "The point-and-shoot bin emptying mechanism is great. Hands stay clean.",
+        "review_id": "RV000789"
+      },
+      {
+        "rating": 3,
+        "source": "Walmart",
+        "reviewer_name": "TriggerFinger",
+        "content": "Why no trigger lock? Dyson needs to add an on/off button like everyone else.",
+        "review_id": "RV000792"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "CleaningPro",
+        "content": "Best cordless vacuum on the market, period. The suction rivals my corded vac.",
+        "review_id": "RV000795"
+      },
+      {
+        "rating": 3,
+        "source": "Walmart",
+        "reviewer_name": "TopHeavy",
+        "content": "Doesn't stand up on its own. You have to lean it or put it in the dock. Annoying if you need to move furniture.",
+        "review_id": "RV000798"
+      }
+    ]
+  },
+  {
+    "product_name": "Roborock S8 Pro Ultra",
+    "product_id": "YJ5922",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "PetOwner",
+        "content": "Great for dog hair. The dual rubber brushes really stop hair from tangling. The dock is a bit large though.",
+        "review_id": "RV000803"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "AppUser",
+        "content": "Roborock app is the best in the business. So many customization options for zones and schedules.",
+        "review_id": "RV000806"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "HappyCustomer",
+        "content": "Suction power is strong. Picks up kitty litter from the cracks in the hardwood floor.",
+        "review_id": "RV000810"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "CornerCleaner",
+        "content": "Does a decent job in corners, but a human with a stick vac is still needed for the tightest spots.",
+        "review_id": "RV000813"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "Efficiency",
+        "content": "Cleans my 2000 sq ft house on a single charge. Battery life is excellent.",
+        "review_id": "RV000817"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "QuickMap",
+        "content": "Quick mapping run took only 10 minutes. Very impressive LiDAR technology.",
+        "review_id": "RV000820"
+      }
+    ]
+  },
+  {
+    "product_name": "Instant Pot Duo 7-in-1",
+    "product_id": "JA6019",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "SoupLover",
+        "content": "Best bone broth ever. It extracts all the flavor in 2 hours instead of 12 hours on the stove.",
+        "review_id": "RV000823"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "CollegeStudent",
+        "content": "Allowed in my dorm. I make pasta, eggs, and chili in it. A kitchen in a pot.",
+        "review_id": "RV000826"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "CheesecakeFan",
+        "content": "Makes the smoothest cheesecake I've ever tasted. The moist environment is perfect for it.",
+        "review_id": "RV000830"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "HardBoiled",
+        "content": "The 5-5-5 method for eggs yields perfect hard boiled eggs that peel effortlessly.",
+        "review_id": "RV000833"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "RibsFan",
+        "content": "Baby back ribs fall off the bone in 30 minutes. Finish them in the oven for BBQ perfection.",
+        "review_id": "RV000837"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "AccessoryFan",
+        "content": "There is a huge ecosystem of accessories. I bought a steamer basket and egg rack.",
+        "review_id": "RV000840"
+      }
+    ]
+  },
+  {
+    "product_name": "Sharp Healsio Air Fryer",
+    "product_id": "UR6116",
+    "reviews": [
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "WellnessMom",
+        "content": "Reduces salt and fat in the food. I feel better feeding my kids nuggets made in this.",
+        "review_id": "RV000843"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "TechieCook",
+        "content": "Controls are intuitive. The water tank is easy to fill and clean.",
+        "review_id": "RV000846"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "Baker",
+        "content": "Bakes bread surprisingly well. The steam injection helps get a good crust rise.",
+        "review_id": "RV000850"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "CapacityUser",
+        "content": "Large capacity. Can fit a whole chicken easily.",
+        "review_id": "RV000853"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "FishFan",
+        "content": "Grills fish without the smell lingering in the house. Skin gets crispy too.",
+        "review_id": "RV000857"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "NoOil",
+        "content": "I use zero oil for fries and they still crunch. Great for my diet.",
+        "review_id": "RV000860"
+      }
+    ]
+  },
+  {
+    "product_name": "Xiaomi Mijia Smart Kettle Pro",
+    "product_id": "FI6213",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Minimalist",
+        "content": "Beautiful white design. Looks very clean on the counter. The digital display on the handle is sleek.",
+        "review_id": "RV000863"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "SafetyFirst",
+        "content": "Double layer insulation means the outside stays cool to the touch. Safe for kids.",
+        "review_id": "RV000866"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "KeepWarm",
+        "content": "The 12-hour keep warm function is a lifesaver. I have hot water ready all day.",
+        "review_id": "RV000870"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Reviewer123",
+        "content": "Lid opens slowly (damping design) so you don't get splashed with hot water drops. Nice detail.",
+        "review_id": "RV000873"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "FormulaMom",
+        "content": "Great for baby formula. I can keep the water at exactly 45C.",
+        "review_id": "RV000877"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "GiftIdea",
+        "content": "Bought as a housewarming gift. They loved the modern look.",
+        "review_id": "RV000880"
+      }
+    ]
+  },
+  {
+    "product_name": "Panasonic Nanoe Hair Dryer",
+    "product_id": "QZ6310",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "TechFan",
+        "content": "The oscillating nozzle is great. Prevents hot spots on my scalp. Cool engineering.",
+        "review_id": "RV000883"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "CurlyGirl",
+        "content": "Comes with a diffuser attachment that works well for my curls. Gentle drying.",
+        "review_id": "RV000886"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "QuickDry",
+        "content": "Powerful airflow. Cuts my drying time in half. Great for busy mornings.",
+        "review_id": "RV000890"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "LongCord",
+        "content": "Generous cord length. I can move around the bathroom easily.",
+        "review_id": "RV000893"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "ReviewerX",
+        "content": "Panasonic reliability. It feels solid and well built.",
+        "review_id": "RV000897"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Design",
+        "content": "The pink and gold color scheme is very stylish.",
+        "review_id": "RV000900"
+      }
+    ]
+  },
+  {
+    "product_name": "Kindle Paperwhite 11th Gen",
+    "product_id": "BQ6407",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Commuter",
+        "content": "Battery lasts for weeks. I read on the train everyday and only charge it once a month.",
+        "review_id": "RV000903"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Student",
+        "content": "Great for PDFs but reading textbooks with diagrams is still a bit clunky compared to an iPad.",
+        "review_id": "RV000906"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "SeniorReader",
+        "content": "I can increase the font size easily. Much better than straining to read paperbacks.",
+        "review_id": "RV000909"
+      },
+      {
+        "rating": 3,
+        "source": "Walmart",
+        "reviewer_name": "Texture",
+        "content": "The back is rubberized plastic which is grippy but attracts fingerprints like crazy.",
+        "review_id": "RV000912"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "ReviewerX",
+        "content": "The amber light is a game changer. Much easier to fall asleep after reading.",
+        "review_id": "RV000916"
+      },
+      {
+        "rating": 3,
+        "source": "Walmart",
+        "reviewer_name": "WirelessCharge",
+        "content": "No wireless charging on the standard Paperwhite. You have to buy the Signature Edition for that.",
+        "review_id": "RV000919"
+      }
+    ]
+  },
+  {
+    "product_name": "Nintendo Switch OLED",
+    "product_id": "MH6504",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Parent",
+        "content": "Great for the kids. The screen is bigger but the console is the same size. Battery life is decent.",
+        "review_id": "RV000923"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Traveler",
+        "content": "Best travel companion. The screen brightness is good enough for playing on a plane.",
+        "review_id": "RV000926"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "GiftBuyer",
+        "content": "Got this for my boyfriend. He hasn't put it down since. A hit.",
+        "review_id": "RV000930"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "StorageNeed",
+        "content": "64GB internal storage is better but still fills up fast. Buy a microSD card immediately.",
+        "review_id": "RV000933"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "RetroGamer",
+        "content": "Nintendo Switch Online library is great for playing classics on a nice screen.",
+        "review_id": "RV000936"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "HappyUser",
+        "content": "Glass screen feels premium compared to the plastic on the original.",
+        "review_id": "RV000939"
+      }
+    ]
+  },
+  {
+    "product_name": "PlayStation 5 Slim",
+    "product_id": "XY6601",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "DigitalUser",
+        "content": "I like that I can add a disc drive later if I want. Modular design is smart. 1TB storage is a nice bump.",
+        "review_id": "RV000943"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "QuietFan",
+        "content": "It runs quiet most of the time. The disc drive makes noise when installing but silent when playing.",
+        "review_id": "RV000946"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "GiftMom",
+        "content": "My son loves it. Easy to set up. Astro's Playroom is a fun free game included.",
+        "review_id": "RV000950"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "SpaceSaver",
+        "content": "30% smaller volume really makes a difference. It doesn't dominate the room anymore.",
+        "review_id": "RV000953"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "HappyGamer",
+        "content": "The UI is snappy and clean. Game Help feature is useful when I get stuck.",
+        "review_id": "RV000957"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "ValuePick",
+        "content": "Same power as the big PS5 but smaller. Good refresh.",
+        "review_id": "RV000960"
+      }
+    ]
+  },
+  {
+    "product_name": "Xbox Series X",
+    "product_id": "IP6698",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Minimalist",
+        "content": "The monolith design is simple and blends in. It's whisper quiet even under load.",
+        "review_id": "RV000963"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "ControllerFan",
+        "content": "Controller is comfortable and familiar. Textured grip is nice. Uses AA batteries which is old school but easy to swap.",
+        "review_id": "RV000966"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "FamilyGamer",
+        "content": "Smart Delivery is great. Buy the game once and it works on Xbox One and Series X optimized.",
+        "review_id": "RV000970"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "DevMode",
+        "content": "You can pay $20 to unlock Dev Mode and run emulators like RetroArch. Amazing for retro gaming.",
+        "review_id": "RV000973"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "HappyBuyer",
+        "content": "Setup via the mobile app was super fast. Did it while the update downloaded.",
+        "review_id": "RV000977"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "DiscUser",
+        "content": "The disc drive is fast and quiet when watching 4K Blu-rays.",
+        "review_id": "RV000980"
+      }
+    ]
+  },
+  {
+    "product_name": "Meta Quest 3",
+    "product_id": "TG6795",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "GamerDad",
+        "content": "Resolution bump is noticeable. Screen door effect is basically gone. Great standalone device.",
+        "review_id": "RV000983"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "ComfortSeeker",
+        "content": "The headset is slimmer and sits closer to the face. Less front heavy than Quest 2.",
+        "review_id": "RV000986"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "MovieWatcher",
+        "content": "Watching movies in Bigscreen Beta feels like a real IMAX theater. Visuals are sharp.",
+        "review_id": "RV000990"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "GlassesUser",
+        "content": "Works okay with glasses, has a depth adjustment. But getting prescription lens inserts is highly recommended.",
+        "review_id": "RV000993"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "SocialVR",
+        "content": "VRChat runs much smoother. Avatars load faster. Great social experience.",
+        "review_id": "RV000997"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "FutureProof",
+        "content": "Best value headset on the market. Capable of standalone and high-end PCVR.",
+        "review_id": "RV001000"
+      }
+    ]
+  },
+  {
+    "product_name": "Apple Vision Pro",
+    "product_id": "EX6892",
+    "reviews": [
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "MovieBuff",
+        "content": "Watching 3D movies in the Cinema Environment is the best movie experience I've ever had. Better than IMAX.",
+        "review_id": "RV001003"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "EarlyAdopter",
+        "content": "The technology is mind-blowing, but the app selection is still limited. Waiting for more native apps.",
+        "review_id": "RV001006"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "QualityKing",
+        "content": "Build quality is exquisite. Aluminum and glass. Feels like a piece of jewelry, not plastic VR.",
+        "review_id": "RV001010"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Traveler",
+        "content": "Travel Mode works great on planes. I watched a movie on a massive screen while cramped in economy.",
+        "review_id": "RV001013"
+      },
+      {
+        "rating": 5,
+        "source": "Walmart",
+        "reviewer_name": "CookBook",
+        "content": "Using the Crouton app while cooking is amazing. Timers floating over my pots.",
+        "review_id": "RV001017"
+      },
+      {
+        "rating": 4,
+        "source": "Walmart",
+        "reviewer_name": "Typist",
+        "content": "Virtual keyboard is slow. You need a Bluetooth keyboard to get any real work done.",
+        "review_id": "RV001020"
+      }
+    ]
+  }
+]
